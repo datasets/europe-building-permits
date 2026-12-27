@@ -12,8 +12,8 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2007-07-01,EA21,Euro area,162.9,152.8,169.2,173.4
 2007-10-01,EA21,Euro area,148.8,139.6,153.8,165.3
 2008-01-01,EA21,Euro area,138.1,135.8,139.5,155.0
-2008-04-01,EA21,Euro area,122.0,125.3,120.3,143.0
-2008-07-01,EA21,Euro area,111.3,119.0,106.7,130.0
+2008-04-01,EA21,Euro area,122.0,125.3,120.3,142.9
+2008-07-01,EA21,Euro area,111.3,119.0,106.7,130.1
 2008-10-01,EA21,Euro area,105.7,111.8,101.4,119.3
 2009-01-01,EA21,Euro area,91.3,97.4,87.6,107.6
 2009-04-01,EA21,Euro area,87.5,97.2,82.1,99.0
@@ -46,7 +46,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2016-01-01,EA21,Euro area,79.7,82.9,77.9,75.2
 2016-04-01,EA21,Euro area,84.3,85.3,83.3,78.3
 2016-07-01,EA21,Euro area,84.8,86.0,84.0,81.2
-2016-10-01,EA21,Euro area,89.4,87.8,90.0,84.6
+2016-10-01,EA21,Euro area,89.4,87.8,90.0,84.5
 2017-01-01,EA21,Euro area,87.3,91.1,85.4,86.5
 2017-04-01,EA21,Euro area,91.8,90.8,92.2,88.3
 2017-07-01,EA21,Euro area,94.7,92.6,95.8,90.8
@@ -54,7 +54,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2018-01-01,EA21,Euro area,94.5,94.5,94.9,93.5
 2018-04-01,EA21,Euro area,95.8,90.9,98.2,94.5
 2018-07-01,EA21,Euro area,92.9,90.7,94.0,94.0
-2018-10-01,EA21,Euro area,93.0,91.3,94.1,94.1
+2018-10-01,EA21,Euro area,93.0,91.3,94.1,94.0
 2019-01-01,EA21,Euro area,89.3,87.7,90.7,92.8
 2019-04-01,EA21,Euro area,93.7,90.6,95.3,92.2
 2019-07-01,EA21,Euro area,94.7,92.7,95.7,92.7
@@ -64,7 +64,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2020-07-01,EA21,Euro area,88.5,89.8,87.4,89.3
 2020-10-01,EA21,Euro area,94.2,94.3,93.8,87.7
 2021-01-01,EA21,Euro area,98.4,101.0,97.1,89.2
-2021-04-01,EA21,Euro area,100.3,100.3,100.0,95.4
+2021-04-01,EA21,Euro area,100.3,100.3,100.0,95.3
 2021-07-01,EA21,Euro area,98.9,99.2,98.8,98.0
 2021-10-01,EA21,Euro area,102.4,99.5,104.0,100.0
 2022-01-01,EA21,Euro area,109.3,109.9,109.5,102.7
@@ -98,7 +98,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2007-07-01,EU27,European Union,134.8,130.9,137.7,140.9
 2007-10-01,EU27,European Union,125.5,121.1,128.4,135.8
 2008-01-01,EU27,European Union,119.1,119.6,117.4,129.8
-2008-04-01,EU27,European Union,108.4,112.5,104.2,121.9
+2008-04-01,EU27,European Union,108.4,112.5,104.2,122.0
 2008-07-01,EU27,European Union,98.8,106.8,94.2,113.0
 2008-10-01,EU27,European Union,92.2,100.7,86.4,104.6
 2009-01-01,EU27,European Union,81.0,90.4,74.7,95.1
@@ -120,7 +120,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2013-01-01,EU27,European Union,65.2,81.2,55.0,65.7
 2013-04-01,EU27,European Union,59.0,65.2,54.9,63.2
 2013-07-01,EU27,European Union,58.5,65.8,53.7,61.5
-2013-10-01,EU27,European Union,59.1,65.7,54.5,60.4
+2013-10-01,EU27,European Union,59.1,65.7,54.5,60.5
 2014-01-01,EU27,European Union,61.9,68.0,58.4,59.6
 2014-04-01,EU27,European Union,60.4,66.5,56.4,60.0
 2014-07-01,EU27,European Union,61.8,66.2,58.6,60.8
@@ -144,7 +144,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2019-01-01,EU27,European Union,87.4,84.6,87.6,88.9
 2019-04-01,EU27,European Union,90.2,86.5,92.4,88.9
 2019-07-01,EU27,European Union,91.8,87.5,94.6,89.7
-2019-10-01,EU27,European Union,94.0,89.5,97.8,90.9
+2019-10-01,EU27,European Union,94.0,89.5,97.8,90.8
 2020-01-01,EU27,European Union,88.4,86.7,89.3,91.1
 2020-04-01,EU27,European Union,75.6,73.0,76.9,87.5
 2020-07-01,EU27,European Union,86.5,87.1,86.0,86.1
@@ -170,7 +170,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2025-07-01,EU27,European Union,85.7,72.3,94.9,80.3
 2025-10-01,EU27,European Union,85.1,72.4,93.9,81.9
 2026-01-01,EU27,European Union,88.1,74.0,96.7,84.3
-2026-04-01,EU27,European Union,89.7,76.7,97.0,87.1
+2026-04-01,EU27,European Union,89.7,76.7,97.0,87.2
 2015-01-01,AL,Albania,1.0,1.1,1.0,
 2015-04-01,AL,Albania,4.4,6.5,2.9,
 2015-07-01,AL,Albania,1.3,0.9,2.1,
@@ -235,13 +235,13 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2003-07-01,AT,Austria,44.7,65.6,36.2,43.3
 2003-10-01,AT,Austria,59.3,100.6,42.4,47.4
 2004-01-01,AT,Austria,50.1,80.9,37.5,49.9
-2004-04-01,AT,Austria,49.3,74.7,38.9,50.8
+2004-04-01,AT,Austria,49.3,74.7,38.9,50.9
 2004-07-01,AT,Austria,52.8,79.7,41.7,52.9
 2004-10-01,AT,Austria,58.0,90.2,44.8,52.5
 2005-01-01,AT,Austria,51.6,71.7,43.4,52.9
 2005-04-01,AT,Austria,58.7,82.1,49.1,55.3
 2005-07-01,AT,Austria,53.8,83.1,41.9,55.5
-2005-10-01,AT,Austria,60.9,87.9,49.8,56.3
+2005-10-01,AT,Austria,60.9,87.9,49.8,56.2
 2006-01-01,AT,Austria,59.8,89.0,47.8,58.3
 2006-04-01,AT,Austria,61.9,88.5,51.0,59.1
 2006-07-01,AT,Austria,64.5,88.0,54.9,61.8
@@ -255,7 +255,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2008-07-01,AT,Austria,50.8,76.2,40.4,58.6
 2008-10-01,AT,Austria,69.4,89.6,61.2,60.2
 2009-01-01,AT,Austria,61.1,69.8,57.6,60.1
-2009-04-01,AT,Austria,62.9,77.5,56.9,61.1
+2009-04-01,AT,Austria,62.9,77.5,56.9,61.0
 2009-07-01,AT,Austria,61.5,80.3,53.8,63.7
 2009-10-01,AT,Austria,55.4,80.2,45.2,60.2
 2010-01-01,AT,Austria,59.0,85.1,48.3,59.7
@@ -277,7 +277,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2014-01-01,AT,Austria,74.0,81.1,71.2,72.8
 2014-04-01,AT,Austria,75.3,82.7,72.3,73.5
 2014-07-01,AT,Austria,75.9,79.5,74.5,73.4
-2014-10-01,AT,Austria,85.0,81.5,86.5,77.6
+2014-10-01,AT,Austria,85.0,81.5,86.5,77.5
 2015-01-01,AT,Austria,75.1,82.7,71.9,77.8
 2015-04-01,AT,Austria,77.7,77.1,77.9,78.4
 2015-07-01,AT,Austria,84.7,82.0,85.7,80.6
@@ -329,7 +329,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2000-07-01,BE,Belgium,73.9,87.6,60.7,
 2000-10-01,BE,Belgium,63.6,81.4,50.4,69.5
 2001-01-01,BE,Belgium,70.3,81.2,62.4,68.8
-2001-04-01,BE,Belgium,66.4,85.4,49.8,68.6
+2001-04-01,BE,Belgium,66.4,85.4,49.8,68.5
 2001-07-01,BE,Belgium,68.0,78.6,57.2,67.1
 2001-10-01,BE,Belgium,62.0,77.5,52.0,66.7
 2002-01-01,BE,Belgium,63.8,76.5,54.5,65.0
@@ -341,7 +341,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2003-07-01,BE,Belgium,76.4,84.1,70.2,70.5
 2003-10-01,BE,Belgium,78.0,84.5,72.8,73.5
 2004-01-01,BE,Belgium,86.3,86.3,87.3,78.5
-2004-04-01,BE,Belgium,83.1,92.5,74.6,80.9
+2004-04-01,BE,Belgium,83.1,92.5,74.6,81.0
 2004-07-01,BE,Belgium,79.9,86.0,75.2,81.8
 2004-10-01,BE,Belgium,87.6,92.3,84.9,84.2
 2005-01-01,BE,Belgium,86.8,93.1,84.1,84.3
@@ -354,19 +354,19 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2006-10-01,BE,Belgium,96.2,91.7,98.9,99.5
 2007-01-01,BE,Belgium,88.1,85.8,92.2,95.4
 2007-04-01,BE,Belgium,84.1,87.2,81.0,91.7
-2007-07-01,BE,Belgium,87.4,83.4,89.5,88.9
-2007-10-01,BE,Belgium,90.6,86.3,96.4,87.6
-2008-01-01,BE,Belgium,88.1,86.9,92.2,87.6
+2007-07-01,BE,Belgium,87.4,83.4,89.5,89.0
+2007-10-01,BE,Belgium,90.6,86.3,96.4,87.5
+2008-01-01,BE,Belgium,88.1,86.9,92.2,87.5
 2008-04-01,BE,Belgium,85.2,88.5,80.1,87.8
 2008-07-01,BE,Belgium,81.5,88.9,76.0,86.3
-2008-10-01,BE,Belgium,89.4,81.7,94.3,86.1
+2008-10-01,BE,Belgium,89.4,81.7,94.3,86.0
 2009-01-01,BE,Belgium,67.6,69.5,67.8,80.9
 2009-04-01,BE,Belgium,74.7,77.1,72.2,78.3
 2009-07-01,BE,Belgium,84.6,89.0,79.1,79.1
 2009-10-01,BE,Belgium,72.4,79.8,67.6,74.8
 2010-01-01,BE,Belgium,81.5,86.3,78.2,78.3
 2010-04-01,BE,Belgium,108.3,129.2,90.7,86.7
-2010-07-01,BE,Belgium,75.6,69.4,80.5,84.4
+2010-07-01,BE,Belgium,75.6,69.4,80.5,84.5
 2010-10-01,BE,Belgium,61.3,62.6,60.7,81.7
 2011-01-01,BE,Belgium,62.9,66.3,59.9,77.0
 2011-04-01,BE,Belgium,67.2,75.2,61.3,66.8
@@ -391,7 +391,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2016-01-01,BE,Belgium,92.7,90.4,95.9,81.0
 2016-04-01,BE,Belgium,97.2,71.8,114.8,86.5
 2016-07-01,BE,Belgium,72.3,61.2,82.9,84.1
-2016-10-01,BE,Belgium,65.6,60.7,67.9,81.9
+2016-10-01,BE,Belgium,65.6,60.7,67.9,82.0
 2017-01-01,BE,Belgium,74.2,65.4,82.6,77.3
 2017-04-01,BE,Belgium,81.1,60.3,99.2,73.3
 2017-07-01,BE,Belgium,70.2,69.8,68.8,72.8
@@ -414,7 +414,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2021-10-01,BE,Belgium,96.8,95.2,97.5,100.0
 2022-01-01,BE,Belgium,93.7,100.4,87.1,98.2
 2022-04-01,BE,Belgium,87.7,94.1,84.6,94.3
-2022-07-01,BE,Belgium,87.6,87.6,88.1,91.4
+2022-07-01,BE,Belgium,87.6,87.6,88.1,91.5
 2022-10-01,BE,Belgium,83.0,81.5,82.4,88.0
 2023-01-01,BE,Belgium,83.5,83.2,85.9,85.5
 2023-04-01,BE,Belgium,80.3,79.0,82.8,83.6
@@ -458,7 +458,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2019-04-01,BA,Bosnia and Herzegovina,86.8,117.6,80.3,76.0
 2019-07-01,BA,Bosnia and Herzegovina,85.7,104.7,82.2,77.8
 2019-10-01,BA,Bosnia and Herzegovina,96.1,98.8,95.3,85.7
-2020-01-01,BA,Bosnia and Herzegovina,78.8,89.8,76.5,86.9
+2020-01-01,BA,Bosnia and Herzegovina,78.8,89.8,76.5,86.8
 2020-04-01,BA,Bosnia and Herzegovina,105.8,88.3,110.1,91.6
 2020-07-01,BA,Bosnia and Herzegovina,84.7,95.7,81.8,91.3
 2020-10-01,BA,Bosnia and Herzegovina,88.1,93.8,86.5,89.3
@@ -470,7 +470,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2022-04-01,BA,Bosnia and Herzegovina,110.8,115.1,110.9,107.2
 2022-07-01,BA,Bosnia and Herzegovina,100.9,100.6,101.3,106.2
 2022-10-01,BA,Bosnia and Herzegovina,101.2,107.6,99.4,108.6
-2023-01-01,BA,Bosnia and Herzegovina,129.3,121.0,131.9,110.5
+2023-01-01,BA,Bosnia and Herzegovina,129.3,121.0,131.9,110.6
 2023-04-01,BA,Bosnia and Herzegovina,83.8,116.1,76.4,103.8
 2023-07-01,BA,Bosnia and Herzegovina,118.6,124.2,117.1,108.2
 2023-10-01,BA,Bosnia and Herzegovina,131.5,133.2,131.7,115.8
@@ -486,7 +486,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2002-04-01,BG,Bulgaria,21.5,27.0,20.3,19.6
 2002-07-01,BG,Bulgaria,23.0,27.9,22.3,20.6
 2002-10-01,BG,Bulgaria,22.1,30.5,20.9,21.6
-2003-01-01,BG,Bulgaria,22.8,35.4,21.2,22.3
+2003-01-01,BG,Bulgaria,22.8,35.4,21.2,22.4
 2003-04-01,BG,Bulgaria,26.3,40.9,23.4,23.6
 2003-07-01,BG,Bulgaria,24.9,43.1,22.1,24.0
 2003-10-01,BG,Bulgaria,30.2,45.6,28.0,26.1
@@ -499,7 +499,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2005-07-01,BG,Bulgaria,81.8,102.1,78.7,77.6
 2005-10-01,BG,Bulgaria,81.6,103.0,78.1,81.7
 2006-01-01,BG,Bulgaria,117.7,86.0,124.9,92.8
-2006-04-01,BG,Bulgaria,118.7,118.2,117.4,99.9
+2006-04-01,BG,Bulgaria,118.7,118.2,117.4,100.0
 2006-07-01,BG,Bulgaria,132.1,117.6,134.5,112.5
 2006-10-01,BG,Bulgaria,156.2,138.6,157.8,131.2
 2007-01-01,BG,Bulgaria,171.7,140.2,180.0,144.7
@@ -565,17 +565,17 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2022-01-01,BG,Bulgaria,109.4,115.5,108.4,102.0
 2022-04-01,BG,Bulgaria,139.8,123.5,143.0,111.7
 2022-07-01,BG,Bulgaria,143.3,114.4,148.2,126.0
-2022-10-01,BG,Bulgaria,91.7,108.5,89.2,121.0
+2022-10-01,BG,Bulgaria,91.7,108.5,89.2,121.1
 2023-01-01,BG,Bulgaria,99.1,112.5,96.9,118.5
 2023-04-01,BG,Bulgaria,122.4,116.5,124.0,114.1
-2023-07-01,BG,Bulgaria,95.8,117.1,92.5,102.3
+2023-07-01,BG,Bulgaria,95.8,117.1,92.5,102.2
 2023-10-01,BG,Bulgaria,150.8,128.0,153.0,117.0
 2024-01-01,BG,Bulgaria,120.1,111.0,121.6,122.3
 2024-04-01,BG,Bulgaria,104.3,112.4,103.7,117.8
 2024-07-01,BG,Bulgaria,90.2,118.0,85.9,116.3
 2024-10-01,BG,Bulgaria,88.6,110.9,85.1,100.8
 2025-01-01,BG,Bulgaria,120.8,127.4,119.5,101.0
-2025-04-01,BG,Bulgaria,102.6,119.0,100.8,100.6
+2025-04-01,BG,Bulgaria,102.6,119.0,100.8,100.5
 2025-07-01,BG,Bulgaria,132.5,124.0,134.3,111.1
 2025-10-01,BG,Bulgaria,140.6,141.0,139.6,124.1
 2026-01-01,BG,Bulgaria,154.8,138.6,157.2,132.6
@@ -589,17 +589,17 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2001-04-01,HR,Croatia,116.1,114.8,116.4,93.0
 2001-07-01,HR,Croatia,119.2,116.4,119.2,102.4
 2001-10-01,HR,Croatia,99.3,110.3,95.9,107.6
-2002-01-01,HR,Croatia,105.6,109.5,105.4,110.1
+2002-01-01,HR,Croatia,105.6,109.5,105.4,110.0
 2002-04-01,HR,Croatia,101.9,111.0,98.5,106.5
-2002-07-01,HR,Croatia,129.0,122.8,130.1,108.9
+2002-07-01,HR,Croatia,129.0,122.8,130.1,109.0
 2002-10-01,HR,Croatia,128.8,121.0,132.1,116.3
-2003-01-01,HR,Croatia,129.3,119.3,133.0,122.3
+2003-01-01,HR,Croatia,129.3,119.3,133.0,122.2
 2003-04-01,HR,Croatia,128.4,115.8,133.7,128.9
 2003-07-01,HR,Croatia,120.7,116.2,121.3,126.8
 2003-10-01,HR,Croatia,127.9,112.5,133.7,126.6
 2004-01-01,HR,Croatia,128.2,114.7,132.1,126.3
 2004-04-01,HR,Croatia,123.6,115.7,127.7,125.1
-2004-07-01,HR,Croatia,118.5,106.7,122.0,124.6
+2004-07-01,HR,Croatia,118.5,106.7,122.0,124.5
 2004-10-01,HR,Croatia,115.8,107.4,119.2,121.5
 2005-01-01,HR,Croatia,116.9,119.8,114.3,118.7
 2005-04-01,HR,Croatia,150.0,127.3,160.7,125.3
@@ -608,9 +608,9 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2006-01-01,HR,Croatia,147.4,123.0,153.0,145.7
 2006-04-01,HR,Croatia,134.2,122.3,140.5,141.7
 2006-07-01,HR,Croatia,145.8,115.2,159.1,142.7
-2006-10-01,HR,Croatia,176.4,117.8,193.4,151.0
+2006-10-01,HR,Croatia,176.4,117.8,193.4,150.9
 2007-01-01,HR,Croatia,160.7,121.1,170.8,154.3
-2007-04-01,HR,Croatia,158.9,103.1,181.8,160.5
+2007-04-01,HR,Croatia,158.9,103.1,181.8,160.4
 2007-07-01,HR,Croatia,135.8,113.2,147.3,157.9
 2007-10-01,HR,Croatia,137.4,98.4,147.7,148.2
 2008-01-01,HR,Croatia,136.0,83.9,151.4,142.0
@@ -657,7 +657,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2018-04-01,HR,Croatia,62.7,76.9,57.3,72.2
 2018-07-01,HR,Croatia,75.9,82.3,72.8,74.8
 2018-10-01,HR,Croatia,69.6,87.5,67.1,70.0
-2019-01-01,HR,Croatia,98.0,82.7,99.2,76.6
+2019-01-01,HR,Croatia,98.0,82.7,99.2,76.5
 2019-04-01,HR,Croatia,89.7,89.9,89.6,83.3
 2019-07-01,HR,Croatia,92.2,95.4,90.9,87.4
 2019-10-01,HR,Croatia,87.1,86.4,90.5,91.8
@@ -666,7 +666,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2020-07-01,HR,Croatia,87.7,99.2,84.1,83.2
 2020-10-01,HR,Croatia,90.8,92.1,92.3,84.1
 2021-01-01,HR,Croatia,97.1,99.9,93.6,90.3
-2021-04-01,HR,Croatia,102.6,95.4,105.2,94.6
+2021-04-01,HR,Croatia,102.6,95.4,105.2,94.5
 2021-07-01,HR,Croatia,94.2,97.5,94.4,96.2
 2021-10-01,HR,Croatia,106.2,107.3,106.8,100.0
 2022-01-01,HR,Croatia,121.8,120.2,120.5,106.2
@@ -683,7 +683,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2024-10-01,HR,Croatia,121.2,120.6,121.0,122.6
 2025-01-01,HR,Croatia,120.4,123.8,118.7,120.0
 2025-04-01,HR,Croatia,135.6,129.2,134.6,121.9
-2025-07-01,HR,Croatia,154.6,127.6,169.5,133.0
+2025-07-01,HR,Croatia,154.6,127.6,169.5,132.9
 2025-10-01,HR,Croatia,112.5,110.6,112.9,130.8
 2026-01-01,HR,Croatia,94.7,93.6,94.8,124.3
 2026-04-01,HR,Croatia,121.0,118.4,118.6,120.7
@@ -720,7 +720,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2007-04-01,CY,Cyprus,190.0,193.4,195.0,182.9
 2007-07-01,CY,Cyprus,204.4,182.3,212.7,191.7
 2007-10-01,CY,Cyprus,189.2,212.4,173.1,195.8
-2008-01-01,CY,Cyprus,163.0,170.5,157.4,186.6
+2008-01-01,CY,Cyprus,163.0,170.5,157.4,186.7
 2008-04-01,CY,Cyprus,195.4,183.9,207.3,188.0
 2008-07-01,CY,Cyprus,183.3,185.3,177.9,182.7
 2008-10-01,CY,Cyprus,226.7,169.6,248.5,192.1
@@ -769,7 +769,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2019-07-01,CY,Cyprus,107.1,92.1,112.4,82.3
 2019-10-01,CY,Cyprus,103.4,99.9,102.3,92.7
 2020-01-01,CY,Cyprus,75.1,74.4,73.1,94.6
-2020-04-01,CY,Cyprus,81.8,73.2,89.7,91.9
+2020-04-01,CY,Cyprus,81.8,73.2,89.7,91.8
 2020-07-01,CY,Cyprus,109.7,116.1,105.6,92.5
 2020-10-01,CY,Cyprus,91.1,88.7,89.5,89.4
 2021-01-01,CY,Cyprus,93.5,92.4,91.5,94.0
@@ -810,7 +810,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2003-01-01,CZ,Czechia,81.7,83.9,79.2,72.0
 2003-04-01,CZ,Czechia,70.5,86.1,52.6,74.0
 2003-07-01,CZ,Czechia,80.5,98.2,60.1,76.9
-2003-10-01,CZ,Czechia,83.1,94.6,69.8,78.9
+2003-10-01,CZ,Czechia,83.1,94.6,69.8,79.0
 2004-01-01,CZ,Czechia,79.0,94.0,61.7,78.3
 2004-04-01,CZ,Czechia,93.5,95.4,91.3,84.0
 2004-07-01,CZ,Czechia,77.7,89.1,64.5,83.3
@@ -839,16 +839,16 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2010-04-01,CZ,Czechia,65.0,80.9,46.7,70.8
 2010-07-01,CZ,Czechia,59.2,82.4,32.5,63.2
 2010-10-01,CZ,Czechia,55.5,74.0,34.2,60.4
-2011-01-01,CZ,Czechia,65.7,82.6,46.2,61.3
+2011-01-01,CZ,Czechia,65.7,82.6,46.2,61.4
 2011-04-01,CZ,Czechia,60.1,85.3,31.2,60.1
-2011-07-01,CZ,Czechia,56.9,82.7,27.1,59.6
-2011-10-01,CZ,Czechia,55.5,77.1,30.5,59.6
+2011-07-01,CZ,Czechia,56.9,82.7,27.1,59.5
+2011-10-01,CZ,Czechia,55.5,77.1,30.5,59.5
 2012-01-01,CZ,Czechia,61.8,71.4,50.6,58.6
 2012-04-01,CZ,Czechia,48.3,70.6,22.7,55.6
 2012-07-01,CZ,Czechia,45.2,68.8,18.0,52.7
 2012-10-01,CZ,Czechia,47.7,70.3,21.6,50.8
 2013-01-01,CZ,Czechia,50.1,65.1,32.7,47.8
-2013-04-01,CZ,Czechia,47.2,60.0,32.4,47.5
+2013-04-01,CZ,Czechia,47.2,60.0,32.4,47.6
 2013-07-01,CZ,Czechia,47.3,60.8,31.8,48.1
 2013-10-01,CZ,Czechia,44.6,55.0,32.6,47.3
 2014-01-01,CZ,Czechia,49.0,58.9,37.7,47.0
@@ -873,7 +873,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2018-10-01,CZ,Czechia,70.4,88.7,49.3,71.8
 2019-01-01,CZ,Czechia,91.7,98.3,84.1,76.2
 2019-04-01,CZ,Czechia,79.5,91.8,65.3,77.8
-2019-07-01,CZ,Czechia,86.6,89.8,83.0,82.1
+2019-07-01,CZ,Czechia,86.6,89.8,83.0,82.0
 2019-10-01,CZ,Czechia,86.6,99.8,71.3,86.1
 2020-01-01,CZ,Czechia,88.3,103.7,70.6,85.2
 2020-04-01,CZ,Czechia,79.4,91.9,65.0,85.2
@@ -905,7 +905,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 1998-01-01,DK,Denmark,46.5,61.2,31.0,
 1998-04-01,DK,Denmark,42.9,66.4,22.5,
 1998-07-01,DK,Denmark,40.3,60.3,19.8,
-1998-10-01,DK,Denmark,44.1,58.4,30.0,43.4
+1998-10-01,DK,Denmark,44.1,58.4,30.0,43.5
 1999-01-01,DK,Denmark,38.3,56.5,19.7,41.4
 1999-04-01,DK,Denmark,43.3,53.3,34.9,41.5
 1999-07-01,DK,Denmark,47.4,60.1,34.8,43.3
@@ -930,7 +930,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2004-04-01,DK,Denmark,70.2,86.0,57.2,72.5
 2004-07-01,DK,Denmark,64.5,83.3,42.9,72.2
 2004-10-01,DK,Denmark,72.6,84.7,62.1,71.2
-2005-01-01,DK,Denmark,78.5,96.6,67.7,71.4
+2005-01-01,DK,Denmark,78.5,96.6,67.7,71.5
 2005-04-01,DK,Denmark,88.6,104.2,69.2,76.0
 2005-07-01,DK,Denmark,83.7,93.4,70.1,80.8
 2005-10-01,DK,Denmark,100.7,119.7,80.4,87.9
@@ -944,7 +944,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2007-10-01,DK,Denmark,48.7,77.5,20.8,54.6
 2008-01-01,DK,Denmark,45.9,69.5,28.5,52.1
 2008-04-01,DK,Denmark,40.3,54.2,22.0,47.7
-2008-07-01,DK,Denmark,34.5,45.8,25.4,42.3
+2008-07-01,DK,Denmark,34.5,45.8,25.4,42.4
 2008-10-01,DK,Denmark,30.5,33.4,24.8,37.8
 2009-01-01,DK,Denmark,17.2,25.9,8.9,30.6
 2009-04-01,DK,Denmark,20.4,28.3,12.6,25.6
@@ -961,7 +961,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2012-01-01,DK,Denmark,45.2,33.7,57.4,43.6
 2012-04-01,DK,Denmark,27.3,31.7,24.0,38.4
 2012-07-01,DK,Denmark,25.9,31.0,22.0,34.7
-2012-10-01,DK,Denmark,28.2,33.5,21.2,31.7
+2012-10-01,DK,Denmark,28.2,33.5,21.2,31.6
 2013-01-01,DK,Denmark,25.1,31.1,21.1,26.6
 2013-04-01,DK,Denmark,31.5,31.4,30.9,27.7
 2013-07-01,DK,Denmark,31.2,31.3,32.2,29.0
@@ -988,7 +988,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2018-10-01,DK,Denmark,103.4,70.8,141.3,102.8
 2019-01-01,DK,Denmark,103.1,71.0,130.6,106.2
 2019-04-01,DK,Denmark,92.9,72.7,109.7,104.2
-2019-07-01,DK,Denmark,93.2,69.9,114.9,98.1
+2019-07-01,DK,Denmark,93.2,69.9,114.9,98.2
 2019-10-01,DK,Denmark,80.7,72.0,92.8,92.5
 2020-01-01,DK,Denmark,96.6,80.7,109.1,90.8
 2020-04-01,DK,Denmark,77.8,76.7,77.6,87.1
@@ -1009,7 +1009,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2024-01-01,DK,Denmark,43.4,45.8,40.9,51.8
 2024-04-01,DK,Denmark,51.6,60.8,39.9,49.7
 2024-07-01,DK,Denmark,51.3,52.4,50.7,48.4
-2024-10-01,DK,Denmark,57.9,67.2,49.9,51.1
+2024-10-01,DK,Denmark,57.9,67.2,49.9,51.0
 2025-01-01,DK,Denmark,50.9,57.6,39.9,52.9
 2025-04-01,DK,Denmark,53.5,64.8,44.3,53.4
 2025-07-01,DK,Denmark,62.4,64.9,61.1,56.2
@@ -1025,7 +1025,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2001-04-01,EE,Estonia,14.1,26.0,12.2,13.6
 2001-07-01,EE,Estonia,17.1,34.3,11.1,15.5
 2001-10-01,EE,Estonia,11.2,23.0,8.8,16.3
-2002-01-01,EE,Estonia,25.4,42.2,13.1,17.0
+2002-01-01,EE,Estonia,25.4,42.2,13.1,16.9
 2002-04-01,EE,Estonia,34.0,51.2,24.0,21.9
 2002-07-01,EE,Estonia,36.6,52.2,31.0,26.8
 2002-10-01,EE,Estonia,47.9,65.0,45.3,36.0
@@ -1035,7 +1035,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2003-10-01,EE,Estonia,49.4,99.1,34.9,39.0
 2004-01-01,EE,Estonia,64.1,124.9,45.4,49.9
 2004-04-01,EE,Estonia,240.9,119.5,273.9,99.3
-2004-07-01,EE,Estonia,60.2,104.9,39.0,103.6
+2004-07-01,EE,Estonia,60.2,104.9,39.0,103.7
 2004-10-01,EE,Estonia,65.5,99.3,58.2,107.7
 2005-01-01,EE,Estonia,43.5,85.9,28.2,102.5
 2005-04-01,EE,Estonia,145.0,107.2,147.4,78.5
@@ -1043,8 +1043,8 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2005-10-01,EE,Estonia,117.4,128.7,120.0,104.3
 2006-01-01,EE,Estonia,105.3,141.9,99.5,119.8
 2006-04-01,EE,Estonia,174.1,150.7,165.2,127.0
-2006-07-01,EE,Estonia,167.4,158.4,166.3,141.0
-2006-10-01,EE,Estonia,139.8,167.5,136.7,146.6
+2006-07-01,EE,Estonia,167.4,158.4,166.3,141.1
+2006-10-01,EE,Estonia,139.8,167.5,136.7,146.7
 2007-01-01,EE,Estonia,130.4,163.8,126.9,152.9
 2007-04-01,EE,Estonia,144.3,145.3,129.0,145.5
 2007-07-01,EE,Estonia,82.8,121.8,62.3,124.3
@@ -1058,7 +1058,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2009-07-01,EE,Estonia,16.7,45.7,4.1,28.0
 2009-10-01,EE,Estonia,35.3,42.2,33.9,24.0
 2010-01-01,EE,Estonia,38.4,39.7,43.6,28.1
-2010-04-01,EE,Estonia,21.8,38.7,8.3,28.1
+2010-04-01,EE,Estonia,21.8,38.7,8.3,28.0
 2010-07-01,EE,Estonia,24.2,39.3,16.8,29.9
 2010-10-01,EE,Estonia,33.3,40.7,30.5,29.4
 2011-01-01,EE,Estonia,45.0,37.0,54.3,31.1
@@ -1082,7 +1082,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2015-07-01,EE,Estonia,68.9,54.4,74.0,57.1
 2015-10-01,EE,Estonia,69.0,56.6,76.5,63.7
 2016-01-01,EE,Estonia,58.8,60.3,62.2,68.8
-2016-04-01,EE,Estonia,83.1,58.9,86.3,69.9
+2016-04-01,EE,Estonia,83.1,58.9,86.3,70.0
 2016-07-01,EE,Estonia,67.9,61.5,70.4,69.7
 2016-10-01,EE,Estonia,64.7,63.0,67.0,68.6
 2017-01-01,EE,Estonia,80.4,67.3,90.8,74.0
@@ -1101,13 +1101,13 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2020-04-01,EE,Estonia,85.2,69.7,88.5,96.8
 2020-07-01,EE,Estonia,152.2,73.7,184.6,106.3
 2020-10-01,EE,Estonia,73.2,83.3,70.3,100.7
-2021-01-01,EE,Estonia,95.2,89.8,102.0,101.4
+2021-01-01,EE,Estonia,95.2,89.8,102.0,101.5
 2021-04-01,EE,Estonia,95.7,104.5,87.9,104.1
 2021-07-01,EE,Estonia,114.9,108.4,115.9,94.8
 2021-10-01,EE,Estonia,94.1,97.3,94.3,100.0
 2022-01-01,EE,Estonia,85.3,96.1,85.5,97.5
-2022-04-01,EE,Estonia,65.9,75.1,59.7,90.1
-2022-07-01,EE,Estonia,69.3,76.4,64.8,78.6
+2022-04-01,EE,Estonia,65.9,75.1,59.7,90.0
+2022-07-01,EE,Estonia,69.3,76.4,64.8,78.7
 2022-10-01,EE,Estonia,87.9,78.7,93.0,77.1
 2023-01-01,EE,Estonia,60.6,69.9,60.2,70.9
 2023-04-01,EE,Estonia,39.0,71.1,22.7,64.2
@@ -1194,7 +1194,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2011-10-01,FI,Finland,61.8,134.0,49.7,71.3
 2012-01-01,FI,Finland,63.5,129.9,52.3,69.5
 2012-04-01,FI,Finland,68.5,126.2,58.0,66.8
-2012-07-01,FI,Finland,72.4,122.2,63.5,66.6
+2012-07-01,FI,Finland,72.4,122.2,63.5,66.5
 2012-10-01,FI,Finland,59.5,107.0,51.4,66.0
 2013-01-01,FI,Finland,60.6,105.0,52.8,65.2
 2013-04-01,FI,Finland,60.5,101.0,52.6,63.2
@@ -1211,7 +1211,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2016-01-01,FI,Finland,85.5,70.8,87.1,76.1
 2016-04-01,FI,Finland,84.4,81.2,85.1,81.4
 2016-07-01,FI,Finland,90.2,79.9,93.0,82.5
-2016-10-01,FI,Finland,93.3,80.5,93.7,88.4
+2016-10-01,FI,Finland,93.3,80.5,93.7,88.3
 2017-01-01,FI,Finland,91.2,81.5,92.5,89.8
 2017-04-01,FI,Finland,109.9,80.3,117.0,96.2
 2017-07-01,FI,Finland,101.5,81.7,105.2,99.0
@@ -1268,7 +1268,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2003-07-01,FR,France,96.5,117.1,76.2,90.2
 2003-10-01,FR,France,99.0,119.9,78.3,93.0
 2004-01-01,FR,France,103.6,123.1,84.4,97.2
-2004-04-01,FR,France,109.1,122.6,95.8,102.1
+2004-04-01,FR,France,109.1,122.6,95.8,102.0
 2004-07-01,FR,France,112.5,124.0,101.1,106.0
 2004-10-01,FR,France,115.4,125.5,105.3,110.2
 2005-01-01,FR,France,116.5,129.4,103.7,113.4
@@ -1284,7 +1284,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2007-07-01,FR,France,125.9,137.2,114.6,131.4
 2007-10-01,FR,France,116.6,123.2,110.2,126.3
 2008-01-01,FR,France,124.1,125.8,122.5,124.2
-2008-04-01,FR,France,108.8,116.2,101.5,118.9
+2008-04-01,FR,France,108.8,116.2,101.5,118.8
 2008-07-01,FR,France,94.8,107.0,82.8,111.1
 2008-10-01,FR,France,90.2,99.4,81.1,104.5
 2009-01-01,FR,France,78.0,84.3,71.8,93.0
@@ -1301,12 +1301,12 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2011-10-01,FR,France,114.6,108.4,120.7,113.9
 2012-01-01,FR,France,104.3,103.5,105.1,113.2
 2012-04-01,FR,France,109.4,97.9,120.7,112.5
-2012-07-01,FR,France,107.5,97.9,117.0,108.9
+2012-07-01,FR,France,107.5,97.9,117.0,109.0
 2012-10-01,FR,France,99.3,103.0,95.7,105.1
 2013-01-01,FR,France,116.5,129.2,104.1,108.2
 2013-04-01,FR,France,84.3,74.7,93.8,101.9
 2013-07-01,FR,France,81.1,73.7,88.4,95.3
-2013-10-01,FR,France,87.9,77.3,98.4,92.4
+2013-10-01,FR,France,87.9,77.3,98.4,92.5
 2014-01-01,FR,France,86.7,77.4,95.8,85.0
 2014-04-01,FR,France,78.8,74.8,82.8,83.6
 2014-07-01,FR,France,78.1,74.0,82.1,82.9
@@ -1380,9 +1380,9 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2004-10-01,DE,Germany,63.0,114.3,41.7,73.4
 2005-01-01,DE,Germany,67.5,135.7,39.0,65.8
 2005-04-01,DE,Germany,62.7,119.9,38.9,63.8
-2005-07-01,DE,Germany,64.6,125.8,39.1,64.4
+2005-07-01,DE,Germany,64.6,125.8,39.1,64.5
 2005-10-01,DE,Germany,68.6,135.8,40.6,65.8
-2006-01-01,DE,Germany,85.9,177.5,47.7,70.4
+2006-01-01,DE,Germany,85.9,177.5,47.7,70.5
 2006-04-01,DE,Germany,70.4,135.0,43.5,72.4
 2006-07-01,DE,Germany,63.6,117.5,41.2,72.1
 2006-10-01,DE,Germany,51.9,86.4,37.6,68.0
@@ -1394,15 +1394,15 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2008-04-01,DE,Germany,47.2,78.1,34.3,48.9
 2008-07-01,DE,Germany,44.2,75.2,31.2,47.6
 2008-10-01,DE,Germany,44.4,76.5,31.0,46.3
-2009-01-01,DE,Germany,44.4,75.5,31.4,45.1
+2009-01-01,DE,Germany,44.4,75.5,31.4,45.0
 2009-04-01,DE,Germany,46.2,74.7,34.3,44.8
 2009-07-01,DE,Germany,48.2,83.2,33.6,45.8
-2009-10-01,DE,Germany,51.8,86.6,37.3,47.7
+2009-10-01,DE,Germany,51.8,86.6,37.3,47.6
 2010-01-01,DE,Germany,48.2,76.9,36.2,48.6
 2010-04-01,DE,Germany,46.5,79.4,32.8,48.7
 2010-07-01,DE,Germany,54.4,90.7,39.3,50.2
 2010-10-01,DE,Germany,53.8,87.9,39.6,50.7
-2011-01-01,DE,Germany,60.7,101.1,43.8,53.8
+2011-01-01,DE,Germany,60.7,101.1,43.8,53.9
 2011-04-01,DE,Germany,60.2,100.7,43.4,57.3
 2011-07-01,DE,Germany,60.2,95.9,45.3,58.7
 2011-10-01,DE,Germany,64.8,103.4,48.7,61.5
@@ -1422,7 +1422,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2015-04-01,DE,Germany,77.0,99.5,67.7,75.1
 2015-07-01,DE,Germany,81.2,108.3,69.9,76.5
 2015-10-01,DE,Germany,84.1,105.8,75.0,79.2
-2016-01-01,DE,Germany,92.3,114.1,83.2,83.6
+2016-01-01,DE,Germany,92.3,114.1,83.2,83.7
 2016-04-01,DE,Germany,91.5,100.1,87.9,87.3
 2016-07-01,DE,Germany,87.5,94.9,84.5,88.8
 2016-10-01,DE,Germany,94.7,98.4,93.1,91.5
@@ -1438,9 +1438,9 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2019-04-01,DE,Germany,92.6,96.6,91.0,91.1
 2019-07-01,DE,Germany,95.7,100.6,93.6,90.7
 2019-10-01,DE,Germany,103.6,98.3,105.8,94.7
-2020-01-01,DE,Germany,90.7,95.1,88.9,95.6
+2020-01-01,DE,Germany,90.7,95.1,88.9,95.7
 2020-04-01,DE,Germany,101.0,100.3,101.3,97.8
-2020-07-01,DE,Germany,94.9,97.5,93.9,97.6
+2020-07-01,DE,Germany,94.9,97.5,93.9,97.5
 2020-10-01,DE,Germany,99.8,104.2,98.0,96.6
 2021-01-01,DE,Germany,108.4,124.0,101.9,101.0
 2021-04-01,DE,Germany,97.3,91.9,99.6,100.1
@@ -1450,7 +1450,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2022-04-01,DE,Germany,98.1,87.2,102.6,99.3
 2022-07-01,DE,Germany,89.2,82.2,92.1,97.5
 2022-10-01,DE,Germany,80.4,72.3,83.8,93.1
-2023-01-01,DE,Germany,73.3,62.2,78.0,85.3
+2023-01-01,DE,Germany,73.3,62.2,78.0,85.2
 2023-04-01,DE,Germany,64.8,52.9,69.7,76.9
 2023-07-01,DE,Germany,59.6,46.4,65.2,69.5
 2023-10-01,DE,Germany,61.4,42.8,69.1,64.8
@@ -1477,7 +1477,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2002-04-01,GR,Greece,474.4,433.9,483.3,439.4
 2002-07-01,GR,Greece,490.5,425.5,504.8,464.3
 2002-10-01,GR,Greece,520.0,451.8,535.0,485.1
-2003-01-01,GR,Greece,521.7,448.1,537.8,501.7
+2003-01-01,GR,Greece,521.7,448.1,537.8,501.6
 2003-04-01,GR,Greece,495.6,460.4,503.4,507.0
 2003-07-01,GR,Greece,470.8,428.9,480.0,502.0
 2003-10-01,GR,Greece,442.3,415.9,448.2,482.6
@@ -1489,14 +1489,14 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2005-04-01,GR,Greece,524.1,424.6,546.0,479.6
 2005-07-01,GR,Greece,633.3,486.4,665.6,529.3
 2005-10-01,GR,Greece,1427.8,642.2,1600.4,771.2
-2006-01-01,GR,Greece,500.6,465.3,508.4,771.4
-2006-04-01,GR,Greece,522.1,460.3,535.7,770.9
+2006-01-01,GR,Greece,500.6,465.3,508.4,771.5
+2006-04-01,GR,Greece,522.1,460.3,535.7,771.0
 2006-07-01,GR,Greece,456.1,428.6,462.2,726.6
 2006-10-01,GR,Greece,391.6,404.7,388.7,467.6
 2007-01-01,GR,Greece,432.3,461.5,425.8,450.5
 2007-04-01,GR,Greece,401.1,430.9,394.6,420.3
 2007-07-01,GR,Greece,351.0,382.0,344.1,394.0
-2007-10-01,GR,Greece,333.4,374.0,324.5,379.5
+2007-10-01,GR,Greece,333.4,374.0,324.5,379.4
 2008-01-01,GR,Greece,312.8,329.7,309.1,349.6
 2008-04-01,GR,Greece,321.4,368.0,311.1,329.6
 2008-07-01,GR,Greece,283.2,355.6,267.2,312.7
@@ -1527,13 +1527,13 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2014-10-01,GR,Greece,22.6,49.4,16.7,25.3
 2015-01-01,GR,Greece,26.8,55.2,20.6,25.3
 2015-04-01,GR,Greece,25.7,57.7,18.6,25.3
-2015-07-01,GR,Greece,20.7,44.4,15.5,24.0
+2015-07-01,GR,Greece,20.7,44.4,15.5,23.9
 2015-10-01,GR,Greece,23.7,49.8,17.9,24.2
 2016-01-01,GR,Greece,23.1,46.5,17.9,23.3
 2016-04-01,GR,Greece,22.1,47.2,16.6,22.4
 2016-07-01,GR,Greece,26.7,52.8,20.9,23.9
 2016-10-01,GR,Greece,28.3,50.8,23.4,25.1
-2017-01-01,GR,Greece,28.3,55.9,22.2,26.3
+2017-01-01,GR,Greece,28.3,55.9,22.2,26.4
 2017-04-01,GR,Greece,28.8,56.2,22.8,28.0
 2017-07-01,GR,Greece,30.7,53.2,25.7,29.0
 2017-10-01,GR,Greece,32.2,60.4,26.0,30.0
@@ -1564,7 +1564,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2024-01-01,GR,Greece,265.7,124.5,296.7,168.2
 2024-04-01,GR,Greece,141.6,89.9,152.9,171.8
 2024-07-01,GR,Greece,153.3,96.8,165.7,175.8
-2024-10-01,GR,Greece,177.6,103.8,193.8,184.5
+2024-10-01,GR,Greece,177.6,103.8,193.8,184.6
 2025-01-01,GR,Greece,100.7,93.7,102.2,143.3
 2025-04-01,GR,Greece,142.9,102.2,151.9,143.6
 2025-07-01,GR,Greece,158.8,98.0,172.2,145.0
@@ -1595,9 +1595,9 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2003-04-01,HU,Hungary,164.7,177.0,156.1,160.0
 2003-07-01,HU,Hungary,184.1,179.0,182.6,166.8
 2003-10-01,HU,Hungary,205.2,179.8,217.1,181.2
-2004-01-01,HU,Hungary,186.6,170.9,194.5,185.2
+2004-01-01,HU,Hungary,186.6,170.9,194.5,185.1
 2004-04-01,HU,Hungary,202.2,162.4,224.5,194.5
-2004-07-01,HU,Hungary,178.6,154.7,204.7,193.2
+2004-07-01,HU,Hungary,178.6,154.7,204.7,193.1
 2004-10-01,HU,Hungary,173.9,145.6,207.1,185.3
 2005-01-01,HU,Hungary,179.8,135.8,199.1,183.6
 2005-04-01,HU,Hungary,174.7,140.3,201.3,176.8
@@ -1635,7 +1635,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2013-04-01,HU,Hungary,25.7,28.3,21.4,29.3
 2013-07-01,HU,Hungary,23.6,29.0,18.1,26.1
 2013-10-01,HU,Hungary,25.0,27.9,23.3,24.4
-2014-01-01,HU,Hungary,27.9,30.4,23.4,25.5
+2014-01-01,HU,Hungary,27.9,30.4,23.4,25.6
 2014-04-01,HU,Hungary,30.0,31.6,27.3,26.6
 2014-07-01,HU,Hungary,37.0,33.1,36.6,30.0
 2014-10-01,HU,Hungary,31.5,32.1,36.2,31.6
@@ -1651,13 +1651,13 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2017-04-01,HU,Hungary,130.1,79.5,169.3,123.3
 2017-07-01,HU,Hungary,126.8,78.3,166.8,128.5
 2017-10-01,HU,Hungary,131.2,72.8,171.8,128.2
-2018-01-01,HU,Hungary,140.5,77.4,184.6,132.1
+2018-01-01,HU,Hungary,140.5,77.4,184.6,132.2
 2018-04-01,HU,Hungary,108.0,74.4,134.6,126.6
 2018-07-01,HU,Hungary,127.5,81.1,164.4,126.8
 2018-10-01,HU,Hungary,131.7,80.5,163.1,126.9
 2019-01-01,HU,Hungary,133.5,91.8,161.4,125.2
 2019-04-01,HU,Hungary,113.1,80.0,137.1,126.4
-2019-07-01,HU,Hungary,136.3,81.2,186.8,128.6
+2019-07-01,HU,Hungary,136.3,81.2,186.8,128.7
 2019-10-01,HU,Hungary,101.9,87.7,111.5,121.2
 2020-01-01,HU,Hungary,92.3,64.9,113.5,110.9
 2020-04-01,HU,Hungary,67.0,70.2,60.2,99.4
@@ -1669,7 +1669,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2021-10-01,HU,Hungary,93.2,97.5,94.5,100.0
 2022-01-01,HU,Hungary,110.5,97.1,118.9,103.2
 2022-04-01,HU,Hungary,125.7,88.9,160.7,107.5
-2022-07-01,HU,Hungary,124.4,75.0,169.0,113.4
+2022-07-01,HU,Hungary,124.4,75.0,169.0,113.5
 2022-10-01,HU,Hungary,113.2,65.3,150.4,118.5
 2023-01-01,HU,Hungary,72.1,54.2,83.9,108.8
 2023-04-01,HU,Hungary,77.5,48.9,102.5,96.8
@@ -1742,7 +1742,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2013-04-01,IE,Ireland,17.5,36.3,6.5,17.9
 2013-07-01,IE,Ireland,13.0,30.7,2.4,17.3
 2013-10-01,IE,Ireland,15.7,35.1,2.5,16.4
-2014-01-01,IE,Ireland,13.6,32.4,2.4,15.0
+2014-01-01,IE,Ireland,13.6,32.4,2.4,14.9
 2014-04-01,IE,Ireland,15.0,36.2,1.7,14.3
 2014-07-01,IE,Ireland,20.0,43.9,5.5,16.1
 2014-10-01,IE,Ireland,19.8,47.5,2.3,17.1
@@ -1758,7 +1758,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2017-04-01,IE,Ireland,43.1,88.2,12.5,43.5
 2017-07-01,IE,Ireland,42.4,90.4,14.8,41.8
 2017-10-01,IE,Ireland,65.2,106.5,40.2,48.0
-2018-01-01,IE,Ireland,67.9,134.0,28.4,54.6
+2018-01-01,IE,Ireland,67.9,134.0,28.4,54.7
 2018-04-01,IE,Ireland,64.9,120.4,27.8,60.1
 2018-07-01,IE,Ireland,71.2,115.9,45.3,67.3
 2018-10-01,IE,Ireland,62.5,107.1,35.1,66.6
@@ -1812,7 +1812,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2004-01-01,IT,Italy,424.6,178.6,482.6,393.0
 2004-04-01,IT,Italy,448.7,188.4,510.7,413.2
 2004-07-01,IT,Italy,443.4,184.8,504.4,428.2
-2004-10-01,IT,Italy,466.3,185.8,531.0,445.7
+2004-10-01,IT,Italy,466.3,185.8,531.0,445.8
 2005-01-01,IT,Italy,452.5,178.4,517.1,452.7
 2005-04-01,IT,Italy,481.0,193.4,549.7,460.8
 2005-07-01,IT,Italy,473.8,187.8,541.2,468.4
@@ -1824,19 +1824,19 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2007-01-01,IT,Italy,433.7,184.6,492.4,432.3
 2007-04-01,IT,Italy,413.4,157.3,474.2,425.1
 2007-07-01,IT,Italy,413.5,163.2,472.8,420.6
-2007-10-01,IT,Italy,404.8,166.6,459.7,416.3
+2007-10-01,IT,Italy,404.8,166.6,459.7,416.4
 2008-01-01,IT,Italy,361.3,149.5,411.2,398.2
-2008-04-01,IT,Italy,309.8,153.2,346.9,372.3
+2008-04-01,IT,Italy,309.8,153.2,346.9,372.4
 2008-07-01,IT,Italy,314.9,160.0,351.8,347.7
 2008-10-01,IT,Italy,294.5,143.1,329.5,320.1
 2009-01-01,IT,Italy,259.7,134.5,289.1,294.7
-2009-04-01,IT,Italy,263.1,141.3,291.9,283.0
+2009-04-01,IT,Italy,263.1,141.3,291.9,283.1
 2009-07-01,IT,Italy,215.4,121.9,237.7,258.2
 2009-10-01,IT,Italy,204.3,122.7,223.2,235.6
 2010-01-01,IT,Italy,188.9,132.0,202.2,217.9
 2010-04-01,IT,Italy,185.8,134.3,197.8,198.6
 2010-07-01,IT,Italy,187.1,138.0,198.9,191.5
-2010-10-01,IT,Italy,173.6,137.9,182.3,183.9
+2010-10-01,IT,Italy,173.6,137.9,182.3,183.8
 2011-01-01,IT,Italy,185.6,136.5,196.9,183.0
 2011-04-01,IT,Italy,175.2,133.3,184.8,180.4
 2011-07-01,IT,Italy,167.6,139.6,174.5,175.5
@@ -1956,7 +1956,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2013-07-01,LV,Latvia,75.1,65.9,134.9,93.2
 2013-10-01,LV,Latvia,82.2,55.1,111.6,91.9
 2014-01-01,LV,Latvia,58.0,62.4,29.8,67.1
-2014-04-01,LV,Latvia,50.1,63.8,34.5,66.4
+2014-04-01,LV,Latvia,50.1,63.8,34.5,66.3
 2014-07-01,LV,Latvia,56.4,65.7,76.6,61.7
 2014-10-01,LV,Latvia,34.2,56.2,14.7,49.7
 2015-01-01,LV,Latvia,39.3,60.1,8.0,45.0
@@ -1973,7 +1973,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2017-10-01,LV,Latvia,61.5,82.5,49.9,62.2
 2018-01-01,LV,Latvia,68.3,75.6,46.8,62.0
 2018-04-01,LV,Latvia,72.4,89.6,47.6,64.9
-2018-07-01,LV,Latvia,76.0,81.7,80.7,69.6
+2018-07-01,LV,Latvia,76.0,81.7,80.7,69.5
 2018-10-01,LV,Latvia,79.7,86.8,86.0,74.1
 2019-01-01,LV,Latvia,70.9,87.1,44.2,74.8
 2019-04-01,LV,Latvia,75.2,93.6,48.4,75.5
@@ -1988,7 +1988,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2021-07-01,LV,Latvia,81.8,92.1,73.8,82.4
 2021-10-01,LV,Latvia,152.9,102.4,218.7,100.0
 2022-01-01,LV,Latvia,143.3,92.9,171.7,114.7
-2022-04-01,LV,Latvia,75.4,101.6,42.5,113.3
+2022-04-01,LV,Latvia,75.4,101.6,42.5,113.4
 2022-07-01,LV,Latvia,94.9,102.3,89.6,116.6
 2022-10-01,LV,Latvia,74.5,94.3,63.1,97.0
 2023-01-01,LV,Latvia,69.4,96.0,36.0,78.6
@@ -2031,7 +2031,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2005-07-01,LT,Lithuania,55.2,55.2,54.2,51.3
 2005-10-01,LT,Lithuania,79.2,59.6,97.5,60.0
 2006-01-01,LT,Lithuania,81.7,61.4,110.1,71.1
-2006-04-01,LT,Lithuania,71.3,63.0,78.6,71.9
+2006-04-01,LT,Lithuania,71.3,63.0,78.6,71.8
 2006-07-01,LT,Lithuania,104.8,70.2,138.3,84.2
 2006-10-01,LT,Lithuania,82.3,86.8,71.8,85.0
 2007-01-01,LT,Lithuania,111.0,88.0,142.3,92.3
@@ -2049,7 +2049,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2010-01-01,LT,Lithuania,38.3,53.8,22.4,36.8
 2010-04-01,LT,Lithuania,35.6,58.5,12.8,35.1
 2010-07-01,LT,Lithuania,52.0,60.0,40.9,39.6
-2010-10-01,LT,Lithuania,42.7,46.5,38.6,42.2
+2010-10-01,LT,Lithuania,42.7,46.5,38.6,42.1
 2011-01-01,LT,Lithuania,36.1,46.6,25.9,41.6
 2011-04-01,LT,Lithuania,33.2,44.2,22.9,41.0
 2011-07-01,LT,Lithuania,41.7,47.4,32.9,38.4
@@ -2083,12 +2083,12 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2018-07-01,LT,Lithuania,73.3,51.0,89.3,80.7
 2018-10-01,LT,Lithuania,67.9,51.7,81.6,80.2
 2019-01-01,LT,Lithuania,51.1,52.9,59.0,68.0
-2019-04-01,LT,Lithuania,86.3,62.4,106.9,69.6
+2019-04-01,LT,Lithuania,86.3,62.4,106.9,69.7
 2019-07-01,LT,Lithuania,94.4,68.9,118.6,74.9
 2019-10-01,LT,Lithuania,72.3,67.9,70.9,76.0
 2020-01-01,LT,Lithuania,77.9,69.4,75.1,82.7
 2020-04-01,LT,Lithuania,76.7,72.6,78.6,80.3
-2020-07-01,LT,Lithuania,59.7,71.4,52.9,71.6
+2020-07-01,LT,Lithuania,59.7,71.4,52.9,71.7
 2020-10-01,LT,Lithuania,89.9,92.0,84.4,76.1
 2021-01-01,LT,Lithuania,123.9,108.3,128.6,87.6
 2021-04-01,LT,Lithuania,91.7,101.4,80.8,91.3
@@ -2122,7 +2122,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2001-07-01,LU,Luxembourg,47.3,66.1,38.5,49.9
 2001-10-01,LU,Luxembourg,44.9,51.6,37.0,47.3
 2002-01-01,LU,Luxembourg,41.5,56.4,29.3,44.6
-2002-04-01,LU,Luxembourg,47.7,65.9,50.3,45.3
+2002-04-01,LU,Luxembourg,47.7,65.9,50.3,45.4
 2002-07-01,LU,Luxembourg,44.2,34.8,33.7,44.6
 2002-10-01,LU,Luxembourg,52.2,72.1,52.4,46.4
 2003-01-01,LU,Luxembourg,51.5,62.7,44.2,48.9
@@ -2135,7 +2135,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2004-10-01,LU,Luxembourg,68.2,53.0,49.2,65.0
 2005-01-01,LU,Luxembourg,71.8,77.0,69.5,69.3
 2005-04-01,LU,Luxembourg,73.7,72.2,62.3,74.3
-2005-07-01,LU,Luxembourg,74.1,83.4,66.0,71.9
+2005-07-01,LU,Luxembourg,74.1,83.4,66.0,72.0
 2005-10-01,LU,Luxembourg,83.6,82.7,88.1,75.8
 2006-01-01,LU,Luxembourg,76.5,74.8,77.2,77.0
 2006-04-01,LU,Luxembourg,71.4,89.2,44.8,76.4
@@ -2149,7 +2149,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2008-04-01,LU,Luxembourg,64.8,66.6,48.4,74.2
 2008-07-01,LU,Luxembourg,65.7,65.6,67.2,71.6
 2008-10-01,LU,Luxembourg,62.9,68.9,69.4,66.7
-2009-01-01,LU,Luxembourg,55.2,45.2,40.9,62.2
+2009-01-01,LU,Luxembourg,55.2,45.2,40.9,62.1
 2009-04-01,LU,Luxembourg,60.9,54.8,57.4,61.2
 2009-07-01,LU,Luxembourg,63.7,57.9,67.9,60.7
 2009-10-01,LU,Luxembourg,67.3,75.0,65.1,61.8
@@ -2164,7 +2164,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2012-01-01,LU,Luxembourg,76.6,74.6,81.4,76.0
 2012-04-01,LU,Luxembourg,73.1,76.1,61.4,75.5
 2012-07-01,LU,Luxembourg,72.2,77.8,72.1,73.5
-2012-10-01,LU,Luxembourg,71.9,78.3,55.9,73.4
+2012-10-01,LU,Luxembourg,71.9,78.3,55.9,73.5
 2013-01-01,LU,Luxembourg,65.1,90.3,60.2,70.6
 2013-04-01,LU,Luxembourg,63.1,78.7,44.0,68.1
 2013-07-01,LU,Luxembourg,62.7,75.7,49.2,65.7
@@ -2205,7 +2205,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2022-04-01,LU,Luxembourg,80.1,84.2,56.0,87.1
 2022-07-01,LU,Luxembourg,88.9,104.0,86.4,85.1
 2022-10-01,LU,Luxembourg,85.3,85.3,70.2,83.3
-2023-01-01,LU,Luxembourg,87.9,79.9,110.3,85.6
+2023-01-01,LU,Luxembourg,87.9,79.9,110.3,85.5
 2023-04-01,LU,Luxembourg,81.2,65.9,79.6,85.8
 2023-07-01,LU,Luxembourg,71.8,56.9,54.5,81.5
 2023-10-01,LU,Luxembourg,60.6,45.2,55.2,75.4
@@ -2228,7 +2228,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2001-04-01,MT,Malta,50.6,129.5,36.8,51.9
 2001-07-01,MT,Malta,58.0,143.4,43.1,51.5
 2001-10-01,MT,Malta,51.8,101.2,43.2,55.2
-2002-01-01,MT,Malta,55.4,134.9,41.5,53.9
+2002-01-01,MT,Malta,55.4,134.9,41.5,54.0
 2002-04-01,MT,Malta,84.6,157.6,71.9,62.4
 2002-07-01,MT,Malta,80.4,175.3,63.8,68.0
 2002-10-01,MT,Malta,68.9,96.2,64.2,72.3
@@ -2262,8 +2262,8 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2009-10-01,MT,Malta,66.0,61.8,66.7,69.9
 2010-01-01,MT,Malta,45.1,61.8,42.2,62.4
 2010-04-01,MT,Malta,77.3,72.4,78.2,61.7
-2010-07-01,MT,Malta,61.0,65.3,60.2,62.3
-2010-10-01,MT,Malta,51.2,51.8,51.1,58.7
+2010-07-01,MT,Malta,61.0,65.3,60.2,62.4
+2010-10-01,MT,Malta,51.2,51.8,51.1,58.6
 2011-01-01,MT,Malta,56.5,51.5,57.4,61.5
 2011-04-01,MT,Malta,63.9,73.8,62.1,58.1
 2011-07-01,MT,Malta,46.2,55.4,44.6,54.5
@@ -2287,14 +2287,14 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2016-01-01,MT,Malta,54.6,62.8,53.1,53.3
 2016-04-01,MT,Malta,93.7,113.6,90.3,63.7
 2016-07-01,MT,Malta,104.1,102.9,104.4,79.1
-2016-10-01,MT,Malta,143.8,143.7,143.9,99.1
+2016-10-01,MT,Malta,143.8,143.7,143.9,99.0
 2017-01-01,MT,Malta,90.9,87.3,91.6,108.1
 2017-04-01,MT,Malta,128.5,132.4,127.9,116.8
 2017-07-01,MT,Malta,132.4,107.9,136.7,123.9
 2017-10-01,MT,Malta,123.5,113.9,125.2,118.8
 2018-01-01,MT,Malta,138.6,124.9,141.0,130.8
 2018-04-01,MT,Malta,212.8,151.2,223.6,151.8
-2018-07-01,MT,Malta,186.5,184.2,186.9,165.4
+2018-07-01,MT,Malta,186.5,184.2,186.9,165.3
 2018-10-01,MT,Malta,142.2,134.2,143.6,170.0
 2019-01-01,MT,Malta,152.4,151.2,152.6,173.5
 2019-04-01,MT,Malta,218.8,170.4,227.3,175.0
@@ -2317,7 +2317,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2023-07-01,MT,Malta,96.4,76.0,100.0,117.2
 2023-10-01,MT,Malta,68.2,77.0,66.7,107.1
 2024-01-01,MT,Malta,137.0,113.6,141.1,107.8
-2024-04-01,MT,Malta,111.8,104.3,113.1,103.4
+2024-04-01,MT,Malta,111.8,104.3,113.1,103.3
 2024-07-01,MT,Malta,92.1,93.7,91.8,102.3
 2024-10-01,MT,Malta,119.2,104.7,121.8,115.0
 2025-01-01,MT,Malta,113.1,94.8,116.3,109.0
@@ -2382,7 +2382,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2007-07-01,ME,Montenegro,331.0,360.7,286.1,309.0
 2007-10-01,ME,Montenegro,387.5,386.9,365.2,364.9
 2008-01-01,ME,Montenegro,428.9,485.2,367.8,372.7
-2008-04-01,ME,Montenegro,460.4,583.6,421.4,402.0
+2008-04-01,ME,Montenegro,460.4,583.6,421.4,401.9
 2008-07-01,ME,Montenegro,497.2,603.3,469.7,443.5
 2008-10-01,ME,Montenegro,490.0,583.6,443.6,469.1
 2009-01-01,ME,Montenegro,588.5,596.7,536.7,509.0
@@ -2410,21 +2410,21 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2014-07-01,ME,Montenegro,403.3,360.7,333.0,500.0
 2014-10-01,ME,Montenegro,549.1,223.0,573.5,507.6
 2015-01-01,ME,Montenegro,562.9,242.6,530.0,475.2
-2015-04-01,ME,Montenegro,454.5,223.0,484.4,492.5
+2015-04-01,ME,Montenegro,454.5,223.0,484.4,492.4
 2015-07-01,ME,Montenegro,484.1,216.4,404.0,512.6
 2015-10-01,ME,Montenegro,449.9,255.7,422.1,487.9
 2016-01-01,ME,Montenegro,457.8,321.3,428.1,461.6
 2016-04-01,ME,Montenegro,612.8,367.2,694.1,501.1
 2016-07-01,ME,Montenegro,550.4,452.5,481.7,517.7
 2016-10-01,ME,Montenegro,400.0,485.2,368.5,505.2
-2017-01-01,ME,Montenegro,534.6,419.7,549.4,524.4
+2017-01-01,ME,Montenegro,534.6,419.7,549.4,524.5
 2017-04-01,ME,Montenegro,581.9,419.7,588.9,516.7
 2017-07-01,ME,Montenegro,1029.2,459.0,954.8,636.4
 2017-10-01,ME,Montenegro,716.6,360.7,564.2,715.6
 2018-01-01,ME,Montenegro,356.0,190.2,298.8,670.9
-2018-04-01,ME,Montenegro,434.8,124.6,447.6,634.2
+2018-04-01,ME,Montenegro,434.8,124.6,447.6,634.1
 2018-07-01,ME,Montenegro,536.6,26.2,461.0,511.0
-2018-10-01,ME,Montenegro,231.2,72.1,251.3,389.7
+2018-10-01,ME,Montenegro,231.2,72.1,251.3,389.6
 2019-01-01,ME,Montenegro,381.0,137.7,343.0,395.9
 2019-04-01,ME,Montenegro,158.3,45.9,177.6,326.8
 2019-07-01,ME,Montenegro,155.7,32.8,157.5,231.6
@@ -2442,11 +2442,11 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2022-07-01,ME,Montenegro,344.2,255.7,416.1,266.8
 2022-10-01,ME,Montenegro,436.8,288.5,367.8,369.6
 2023-01-01,ME,Montenegro,352.1,223.0,357.8,361.6
-2023-04-01,ME,Montenegro,503.1,150.8,453.6,409.0
+2023-04-01,ME,Montenegro,503.1,150.8,453.6,409.1
 2023-07-01,ME,Montenegro,162.9,196.7,265.3,363.7
 2023-10-01,ME,Montenegro,376.4,209.8,281.4,348.6
 2024-01-01,ME,Montenegro,315.3,275.4,252.6,339.4
-2024-04-01,ME,Montenegro,249.6,196.7,103.2,276.0
+2024-04-01,ME,Montenegro,249.6,196.7,103.2,276.1
 2024-07-01,ME,Montenegro,304.8,183.6,558.8,311.5
 2024-10-01,ME,Montenegro,104.4,150.8,101.8,243.5
 2025-01-01,ME,Montenegro,162.9,124.6,78.4,205.4
@@ -2484,7 +2484,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2006-04-01,NL,Netherlands,147.1,177.2,111.1,131.6
 2006-07-01,NL,Netherlands,130.0,161.5,92.3,136.6
 2006-10-01,NL,Netherlands,106.1,122.3,86.8,132.9
-2007-01-01,NL,Netherlands,118.2,136.5,96.4,125.4
+2007-01-01,NL,Netherlands,118.2,136.5,96.4,125.3
 2007-04-01,NL,Netherlands,113.4,141.4,79.9,116.9
 2007-07-01,NL,Netherlands,136.7,160.8,108.0,118.6
 2007-10-01,NL,Netherlands,116.4,124.0,107.3,121.2
@@ -2501,25 +2501,25 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2010-07-01,NL,Netherlands,88.3,82.9,94.7,89.2
 2010-10-01,NL,Netherlands,84.0,82.5,85.7,84.1
 2011-01-01,NL,Netherlands,93.6,104.3,80.9,89.0
-2011-04-01,NL,Netherlands,75.9,74.2,78.0,85.4
+2011-04-01,NL,Netherlands,75.9,74.2,78.0,85.5
 2011-07-01,NL,Netherlands,71.8,81.3,60.5,81.3
 2011-10-01,NL,Netherlands,66.3,70.7,61.0,76.9
 2012-01-01,NL,Netherlands,50.0,41.9,59.7,66.0
 2012-04-01,NL,Netherlands,57.9,48.5,69.1,61.5
-2012-07-01,NL,Netherlands,57.2,47.9,68.3,57.8
+2012-07-01,NL,Netherlands,57.2,47.9,68.3,57.9
 2012-10-01,NL,Netherlands,42.8,35.8,51.1,52.0
 2013-01-01,NL,Netherlands,34.8,25.5,45.9,48.2
 2013-04-01,NL,Netherlands,37.3,27.4,49.2,43.0
 2013-07-01,NL,Netherlands,32.8,24.1,43.3,36.9
 2013-10-01,NL,Netherlands,37.9,27.7,49.9,35.7
 2014-01-01,NL,Netherlands,44.6,40.1,49.9,38.1
-2014-04-01,NL,Netherlands,48.5,43.6,54.3,40.9
+2014-04-01,NL,Netherlands,48.5,43.6,54.3,41.0
 2014-07-01,NL,Netherlands,65.0,58.5,72.8,49.0
 2014-10-01,NL,Netherlands,58.7,52.9,65.8,54.2
 2015-01-01,NL,Netherlands,100.1,101.8,98.0,68.1
 2015-04-01,NL,Netherlands,81.1,82.5,79.4,76.2
 2015-07-01,NL,Netherlands,57.4,58.4,56.2,74.3
-2015-10-01,NL,Netherlands,54.0,54.9,52.8,73.2
+2015-10-01,NL,Netherlands,54.0,54.9,52.8,73.1
 2016-01-01,NL,Netherlands,60.3,67.4,51.8,63.2
 2016-04-01,NL,Netherlands,69.6,77.8,59.8,60.3
 2016-07-01,NL,Netherlands,74.1,82.8,63.6,64.5
@@ -2534,13 +2534,13 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2018-10-01,NL,Netherlands,96.9,106.7,85.2,92.3
 2019-01-01,NL,Netherlands,73.3,82.1,62.8,87.5
 2019-04-01,NL,Netherlands,76.1,85.2,65.2,85.6
-2019-07-01,NL,Netherlands,71.5,80.1,61.3,79.4
+2019-07-01,NL,Netherlands,71.5,80.1,61.3,79.5
 2019-10-01,NL,Netherlands,85.1,95.3,72.9,76.5
 2020-01-01,NL,Netherlands,88.3,93.8,81.8,80.2
 2020-04-01,NL,Netherlands,81.9,87.0,75.8,81.7
 2020-07-01,NL,Netherlands,90.3,95.9,83.6,86.4
 2020-10-01,NL,Netherlands,93.7,99.6,86.8,88.5
-2021-01-01,NL,Netherlands,104.7,104.7,104.7,92.6
+2021-01-01,NL,Netherlands,104.7,104.7,104.7,92.7
 2021-04-01,NL,Netherlands,112.2,112.2,112.2,100.2
 2021-07-01,NL,Netherlands,84.4,84.4,84.4,98.8
 2021-10-01,NL,Netherlands,98.7,98.7,98.7,100.0
@@ -2578,7 +2578,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2011-01-01,MK,North Macedonia,34.3,42.1,33.3,48.4
 2011-04-01,MK,North Macedonia,57.3,57.3,57.3,51.3
 2011-07-01,MK,North Macedonia,64.7,52.9,66.1,55.4
-2011-10-01,MK,North Macedonia,54.3,67.8,52.6,52.7
+2011-10-01,MK,North Macedonia,54.3,67.8,52.6,52.6
 2012-01-01,MK,North Macedonia,47.8,48.9,47.7,56.0
 2012-04-01,MK,North Macedonia,52.7,67.2,51.0,54.9
 2012-07-01,MK,North Macedonia,88.2,71.2,90.3,60.8
@@ -2647,7 +2647,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2001-07-01,NO,Norway,79.2,93.2,69.8,80.5
 2001-10-01,NO,Norway,74.9,92.7,61.2,79.2
 2002-01-01,NO,Norway,72.6,93.5,64.7,76.7
-2002-04-01,NO,Norway,68.7,87.7,57.4,73.9
+2002-04-01,NO,Norway,68.7,87.7,57.4,73.8
 2002-07-01,NO,Norway,73.2,84.0,64.8,72.3
 2002-10-01,NO,Norway,72.7,79.6,66.0,71.8
 2003-01-01,NO,Norway,74.2,71.6,78.9,72.2
@@ -2668,9 +2668,9 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2006-10-01,NO,Norway,126.4,121.2,128.1,113.8
 2007-01-01,NO,Norway,112.8,102.5,119.2,111.8
 2007-04-01,NO,Norway,117.4,106.3,125.8,114.5
-2007-07-01,NO,Norway,105.6,95.2,111.4,115.6
+2007-07-01,NO,Norway,105.6,95.2,111.4,115.5
 2007-10-01,NO,Norway,101.8,103.8,99.0,109.4
-2008-01-01,NO,Norway,93.4,106.8,84.6,104.6
+2008-01-01,NO,Norway,93.4,106.8,84.6,104.5
 2008-04-01,NO,Norway,87.1,105.4,77.4,97.0
 2008-07-01,NO,Norway,87.9,101.8,78.6,92.5
 2008-10-01,NO,Norway,78.4,94.9,67.1,86.7
@@ -2684,7 +2684,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2010-10-01,NO,Norway,78.4,91.7,66.0,65.6
 2011-01-01,NO,Norway,105.1,106.6,110.8,77.0
 2011-04-01,NO,Norway,95.4,104.0,85.7,85.5
-2011-07-01,NO,Norway,80.9,103.9,67.6,89.9
+2011-07-01,NO,Norway,80.9,103.9,67.6,90.0
 2011-10-01,NO,Norway,89.6,102.2,79.4,92.8
 2012-01-01,NO,Norway,83.6,102.3,76.5,87.4
 2012-04-01,NO,Norway,104.1,104.0,100.5,89.5
@@ -2735,7 +2735,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2023-07-01,NO,Norway,71.0,65.4,73.7,77.4
 2023-10-01,NO,Norway,63.8,61.2,65.4,69.6
 2024-01-01,NO,Norway,71.3,59.4,77.4,68.5
-2024-04-01,NO,Norway,58.1,54.5,61.4,66.1
+2024-04-01,NO,Norway,58.1,54.5,61.4,66.0
 2024-07-01,NO,Norway,58.4,57.4,58.4,62.9
 2024-10-01,NO,Norway,44.1,53.9,38.9,58.0
 2025-01-01,NO,Norway,67.8,61.9,70.4,57.1
@@ -2784,7 +2784,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2009-01-01,PL,Poland,57.6,68.5,48.8,63.6
 2009-04-01,PL,Poland,48.4,63.9,36.8,58.5
 2009-07-01,PL,Poland,49.2,64.9,40.4,53.1
-2009-10-01,PL,Poland,46.2,64.3,32.7,50.3
+2009-10-01,PL,Poland,46.2,64.3,32.7,50.4
 2010-01-01,PL,Poland,47.9,64.1,35.8,47.9
 2010-04-01,PL,Poland,48.1,65.2,35.5,47.9
 2010-07-01,PL,Poland,51.4,64.0,44.5,48.4
@@ -2816,9 +2816,9 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2017-01-01,PL,Poland,73.8,66.2,80.5,65.9
 2017-04-01,PL,Poland,77.6,65.4,86.1,70.4
 2017-07-01,PL,Poland,68.2,66.8,67.9,71.6
-2017-10-01,PL,Poland,70.2,66.8,72.7,72.4
+2017-10-01,PL,Poland,70.2,66.8,72.7,72.5
 2018-01-01,PL,Poland,81.2,70.6,90.0,74.3
-2018-04-01,PL,Poland,72.6,72.7,71.7,73.1
+2018-04-01,PL,Poland,72.6,72.7,71.7,73.0
 2018-07-01,PL,Poland,71.0,70.2,70.7,73.8
 2018-10-01,PL,Poland,74.1,71.4,76.9,74.7
 2019-01-01,PL,Poland,71.0,73.4,70.0,72.2
@@ -2843,7 +2843,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2023-10-01,PL,Poland,77.0,62.2,88.7,70.5
 2024-01-01,PL,Poland,86.7,63.4,103.4,75.8
 2024-04-01,PL,Poland,86.7,64.2,98.6,80.3
-2024-07-01,PL,Poland,87.4,64.9,105.1,84.4
+2024-07-01,PL,Poland,87.4,64.9,105.1,84.5
 2024-10-01,PL,Poland,81.6,66.4,93.9,85.6
 2025-01-01,PL,Poland,78.1,67.4,86.5,83.5
 2025-04-01,PL,Poland,68.3,68.7,63.2,78.8
@@ -2860,9 +2860,9 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2001-04-01,PT,Portugal,448.4,277.9,589.8,428.6
 2001-07-01,PT,Portugal,426.8,272.6,557.0,429.2
 2001-10-01,PT,Portugal,386.9,277.2,506.8,418.0
-2002-01-01,PT,Portugal,367.3,270.7,464.6,407.3
+2002-01-01,PT,Portugal,367.3,270.7,464.6,407.4
 2002-04-01,PT,Portugal,351.5,265.3,447.2,383.1
-2002-07-01,PT,Portugal,374.1,280.3,435.3,370.0
+2002-07-01,PT,Portugal,374.1,280.3,435.3,369.9
 2002-10-01,PT,Portugal,308.5,239.6,386.5,350.4
 2003-01-01,PT,Portugal,297.0,230.9,372.2,332.8
 2003-04-01,PT,Portugal,304.6,240.7,361.0,321.1
@@ -2887,7 +2887,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2008-01-01,PT,Portugal,215.6,179.4,237.8,228.8
 2008-04-01,PT,Portugal,181.9,152.0,213.7,217.2
 2008-07-01,PT,Portugal,150.8,140.9,161.2,194.0
-2008-10-01,PT,Portugal,122.3,122.5,126.7,167.6
+2008-10-01,PT,Portugal,122.3,122.5,126.7,167.7
 2009-01-01,PT,Portugal,110.2,108.8,108.3,141.3
 2009-04-01,PT,Portugal,99.6,110.9,87.6,120.7
 2009-07-01,PT,Portugal,93.1,109.9,82.0,106.3
@@ -2902,7 +2902,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2011-10-01,PT,Portugal,58.5,74.5,42.0,64.8
 2012-01-01,PT,Portugal,50.9,67.0,35.2,59.0
 2012-04-01,PT,Portugal,41.9,57.6,28.2,53.2
-2012-07-01,PT,Portugal,40.9,57.0,24.1,48.1
+2012-07-01,PT,Portugal,40.9,57.0,24.1,48.0
 2012-10-01,PT,Portugal,34.7,52.5,18.6,42.1
 2013-01-01,PT,Portugal,29.4,41.8,17.0,36.7
 2013-04-01,PT,Portugal,27.4,43.0,15.2,33.1
@@ -2922,7 +2922,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2016-10-01,PT,Portugal,46.7,57.7,37.6,43.1
 2017-01-01,PT,Portugal,51.2,60.6,42.5,47.1
 2017-04-01,PT,Portugal,54.3,61.2,44.1,48.9
-2017-07-01,PT,Portugal,55.6,65.9,47.9,51.9
+2017-07-01,PT,Portugal,55.6,65.9,47.9,52.0
 2017-10-01,PT,Portugal,56.9,63.5,53.7,54.5
 2018-01-01,PT,Portugal,70.4,74.4,61.6,59.3
 2018-04-01,PT,Portugal,78.3,79.2,75.7,65.3
@@ -2936,7 +2936,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2020-04-01,PT,Portugal,86.0,82.2,91.5,89.6
 2020-07-01,PT,Portugal,91.0,92.9,89.1,89.0
 2020-10-01,PT,Portugal,97.6,92.7,100.2,91.6
-2021-01-01,PT,Portugal,98.8,100.8,96.9,93.4
+2021-01-01,PT,Portugal,98.8,100.8,96.9,93.3
 2021-04-01,PT,Portugal,104.9,103.5,103.8,98.1
 2021-07-01,PT,Portugal,102.4,96.4,105.4,100.9
 2021-10-01,PT,Portugal,93.8,99.3,93.8,100.0
@@ -2962,8 +2962,8 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2000-01-01,RO,Romania,27.3,56.1,4.8,
 2000-04-01,RO,Romania,29.2,61.4,5.2,
 2000-07-01,RO,Romania,29.9,61.8,5.7,
-2000-10-01,RO,Romania,31.4,66.5,5.8,29.5
-2001-01-01,RO,Romania,32.9,69.3,5.7,30.9
+2000-10-01,RO,Romania,31.4,66.5,5.8,29.4
+2001-01-01,RO,Romania,32.9,69.3,5.7,30.8
 2001-04-01,RO,Romania,31.8,62.8,5.1,31.5
 2001-07-01,RO,Romania,32.9,73.3,4.6,32.2
 2001-10-01,RO,Romania,32.4,67.8,8.8,32.5
@@ -2971,10 +2971,10 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2002-04-01,RO,Romania,33.9,66.6,8.9,32.9
 2002-07-01,RO,Romania,24.1,55.1,2.5,30.6
 2002-10-01,RO,Romania,25.4,55.0,3.9,28.9
-2003-01-01,RO,Romania,26.4,49.9,5.4,27.5
+2003-01-01,RO,Romania,26.4,49.9,5.4,27.4
 2003-04-01,RO,Romania,26.5,51.9,5.8,25.6
 2003-07-01,RO,Romania,28.0,55.1,7.5,26.6
-2003-10-01,RO,Romania,28.9,59.0,6.0,27.5
+2003-10-01,RO,Romania,28.9,59.0,6.0,27.4
 2004-01-01,RO,Romania,29.5,60.7,5.7,28.2
 2004-04-01,RO,Romania,31.9,69.8,5.7,29.6
 2004-07-01,RO,Romania,32.7,69.0,5.2,30.8
@@ -2995,13 +2995,13 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2008-04-01,RO,Romania,128.5,121.8,102.7,106.8
 2008-07-01,RO,Romania,93.3,116.4,74.7,109.8
 2008-10-01,RO,Romania,80.0,113.0,60.0,107.5
-2009-01-01,RO,Romania,68.4,117.8,37.5,92.6
+2009-01-01,RO,Romania,68.4,117.8,37.5,92.5
 2009-04-01,RO,Romania,59.6,95.2,30.5,75.3
 2009-07-01,RO,Romania,57.7,91.1,30.5,66.4
 2009-10-01,RO,Romania,53.0,93.6,22.0,59.7
 2010-01-01,RO,Romania,49.6,84.4,15.9,55.0
 2010-04-01,RO,Romania,51.8,84.9,51.0,53.0
-2010-07-01,RO,Romania,47.0,83.7,19.9,50.3
+2010-07-01,RO,Romania,47.0,83.7,19.9,50.4
 2010-10-01,RO,Romania,45.8,81.3,17.4,48.5
 2011-01-01,RO,Romania,45.2,80.1,15.6,47.5
 2011-04-01,RO,Romania,42.5,80.1,16.7,45.1
@@ -3018,7 +3018,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2014-01-01,RO,Romania,49.7,73.4,32.6,46.7
 2014-04-01,RO,Romania,51.0,74.8,34.5,48.5
 2014-07-01,RO,Romania,53.6,72.3,33.8,50.5
-2014-10-01,RO,Romania,57.9,74.9,47.6,53.1
+2014-10-01,RO,Romania,57.9,74.9,47.6,53.0
 2015-01-01,RO,Romania,57.9,75.0,45.8,55.1
 2015-04-01,RO,Romania,57.5,75.5,45.9,56.7
 2015-07-01,RO,Romania,60.4,77.3,46.8,58.4
@@ -3027,15 +3027,15 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2016-04-01,RO,Romania,70.3,72.0,67.5,63.3
 2016-07-01,RO,Romania,70.5,73.6,68.1,65.8
 2016-10-01,RO,Romania,71.8,72.9,70.7,68.8
-2017-01-01,RO,Romania,74.8,72.2,73.6,71.9
+2017-01-01,RO,Romania,74.8,72.2,73.6,71.8
 2017-04-01,RO,Romania,76.6,77.2,77.6,73.4
 2017-07-01,RO,Romania,80.6,77.8,82.2,75.9
 2017-10-01,RO,Romania,86.8,80.4,90.5,79.7
 2018-01-01,RO,Romania,88.7,80.7,92.8,83.2
 2018-04-01,RO,Romania,89.6,80.6,94.4,86.4
-2018-07-01,RO,Romania,89.1,81.2,98.8,88.6
+2018-07-01,RO,Romania,89.1,81.2,98.8,88.5
 2018-10-01,RO,Romania,85.9,80.1,94.4,88.3
-2019-01-01,RO,Romania,112.8,85.2,99.8,94.4
+2019-01-01,RO,Romania,112.8,85.2,99.8,94.3
 2019-04-01,RO,Romania,87.6,80.2,100.0,93.8
 2019-07-01,RO,Romania,85.7,77.4,98.4,93.0
 2019-10-01,RO,Romania,89.1,85.1,106.9,93.8
@@ -3047,10 +3047,10 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2021-04-01,RO,Romania,100.6,102.2,100.6,96.8
 2021-07-01,RO,Romania,100.1,96.7,101.1,98.8
 2021-10-01,RO,Romania,98.9,102.0,96.8,100.0
-2022-01-01,RO,Romania,96.6,101.0,88.9,99.1
+2022-01-01,RO,Romania,96.6,101.0,88.9,99.0
 2022-04-01,RO,Romania,95.9,89.3,81.8,97.9
 2022-07-01,RO,Romania,96.1,82.7,126.9,96.9
-2022-10-01,RO,Romania,90.8,76.7,101.0,94.9
+2022-10-01,RO,Romania,90.8,76.7,101.0,94.8
 2023-01-01,RO,Romania,92.1,72.5,90.5,93.7
 2023-04-01,RO,Romania,77.4,67.3,70.7,89.1
 2023-07-01,RO,Romania,64.2,64.3,69.3,81.1
@@ -3060,7 +3060,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2024-07-01,RO,Romania,64.7,70.5,68.3,66.3
 2024-10-01,RO,Romania,83.1,67.1,103.3,70.1
 2025-01-01,RO,Romania,70.9,68.2,69.2,71.5
-2025-04-01,RO,Romania,75.5,69.9,67.6,73.6
+2025-04-01,RO,Romania,75.5,69.9,67.6,73.5
 2025-07-01,RO,Romania,80.1,71.1,90.8,77.4
 2025-10-01,RO,Romania,83.4,71.2,99.5,77.5
 2026-01-01,RO,Romania,78.4,66.4,83.4,79.3
@@ -3086,14 +3086,14 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2004-04-01,RS,Serbia,28.4,32.9,27.7,30.4
 2004-07-01,RS,Serbia,40.5,38.4,41.7,33.4
 2004-10-01,RS,Serbia,32.2,34.8,31.9,33.1
-2005-01-01,RS,Serbia,29.5,35.5,28.1,32.7
+2005-01-01,RS,Serbia,29.5,35.5,28.1,32.6
 2005-04-01,RS,Serbia,38.9,45.8,37.9,35.3
 2005-07-01,RS,Serbia,38.0,42.5,38.0,34.6
 2005-10-01,RS,Serbia,33.9,35.5,33.5,35.1
 2006-01-01,RS,Serbia,32.5,33.8,31.8,35.8
 2006-04-01,RS,Serbia,35.2,45.2,33.6,34.9
 2006-07-01,RS,Serbia,33.6,35.9,33.2,33.8
-2006-10-01,RS,Serbia,36.9,36.7,36.7,34.6
+2006-10-01,RS,Serbia,36.9,36.7,36.7,34.5
 2007-01-01,RS,Serbia,47.8,50.4,45.8,38.4
 2007-04-01,RS,Serbia,49.1,55.1,48.4,41.9
 2007-07-01,RS,Serbia,46.9,58.2,45.6,45.2
@@ -3105,7 +3105,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2009-01-01,RS,Serbia,43.6,50.7,41.3,49.3
 2009-04-01,RS,Serbia,42.4,55.0,40.7,48.4
 2009-07-01,RS,Serbia,44.8,50.4,44.1,47.7
-2009-10-01,RS,Serbia,43.8,43.8,44.1,43.7
+2009-10-01,RS,Serbia,43.8,43.8,44.1,43.6
 2010-01-01,RS,Serbia,38.2,39.2,37.3,42.3
 2010-04-01,RS,Serbia,34.2,38.5,33.6,40.2
 2010-07-01,RS,Serbia,33.1,38.5,32.2,37.3
@@ -3145,9 +3145,9 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2019-01-01,RS,Serbia,74.5,58.4,75.2,64.8
 2019-04-01,RS,Serbia,68.5,65.6,68.9,66.2
 2019-07-01,RS,Serbia,89.3,68.9,92.8,74.8
-2019-10-01,RS,Serbia,87.9,65.6,91.0,80.1
+2019-10-01,RS,Serbia,87.9,65.6,91.0,80.0
 2020-01-01,RS,Serbia,90.0,65.6,99.1,83.9
-2020-04-01,RS,Serbia,92.6,60.3,97.3,89.9
+2020-04-01,RS,Serbia,92.6,60.3,97.3,90.0
 2020-07-01,RS,Serbia,77.6,73.8,78.1,87.0
 2020-10-01,RS,Serbia,78.4,89.2,77.2,84.7
 2021-01-01,RS,Serbia,90.9,97.4,88.0,84.9
@@ -3167,7 +3167,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2024-07-01,RS,Serbia,107.3,95.7,102.5,107.4
 2024-10-01,RS,Serbia,124.5,104.0,143.9,110.3
 2025-01-01,RS,Serbia,104.8,97.8,101.7,111.7
-2025-04-01,RS,Serbia,111.6,95.8,106.8,112.1
+2025-04-01,RS,Serbia,111.6,95.8,106.8,112.0
 2025-07-01,RS,Serbia,100.8,99.1,93.8,110.4
 2025-10-01,RS,Serbia,133.4,101.1,158.5,112.7
 2026-01-01,RS,Serbia,115.5,109.0,110.3,115.3
@@ -3219,7 +3219,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2014-01-01,SK,Slovakia,56.4,63.9,64.2,61.9
 2014-04-01,SK,Slovakia,68.3,65.5,56.3,58.6
 2014-07-01,SK,Slovakia,64.5,67.9,51.8,60.2
-2014-10-01,SK,Slovakia,60.6,69.3,54.8,62.4
+2014-10-01,SK,Slovakia,60.6,69.3,54.8,62.5
 2015-01-01,SK,Slovakia,68.2,74.3,77.6,65.4
 2015-04-01,SK,Slovakia,93.8,77.1,103.5,71.8
 2015-07-01,SK,Slovakia,78.6,76.1,68.2,75.3
@@ -3242,14 +3242,14 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2019-10-01,SK,Slovakia,109.2,101.6,118.4,89.0
 2020-01-01,SK,Slovakia,89.4,95.6,104.3,94.5
 2020-04-01,SK,Slovakia,67.3,88.9,31.9,91.2
-2020-07-01,SK,Slovakia,91.5,95.5,72.7,89.4
+2020-07-01,SK,Slovakia,91.5,95.5,72.7,89.3
 2020-10-01,SK,Slovakia,84.3,97.3,67.1,83.1
 2021-01-01,SK,Slovakia,71.0,98.9,54.1,78.5
 2021-04-01,SK,Slovakia,103.3,100.5,92.5,87.5
-2021-07-01,SK,Slovakia,101.6,101.2,95.1,90.1
+2021-07-01,SK,Slovakia,101.6,101.2,95.1,90.0
 2021-10-01,SK,Slovakia,124.1,99.4,158.3,100.0
 2022-01-01,SK,Slovakia,71.4,91.4,60.6,100.1
-2022-04-01,SK,Slovakia,104.3,96.4,103.3,100.4
+2022-04-01,SK,Slovakia,104.3,96.4,103.3,100.3
 2022-07-01,SK,Slovakia,80.6,89.1,58.4,95.1
 2022-10-01,SK,Slovakia,78.8,86.3,71.7,83.8
 2023-01-01,SK,Slovakia,88.1,82.8,108.2,87.9
@@ -3263,7 +3263,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2025-01-01,SK,Slovakia,53.6,53.9,62.9,58.0
 2025-04-01,SK,Slovakia,65.7,56.4,69.6,56.0
 2025-07-01,SK,Slovakia,37.4,50.6,16.2,52.6
-2025-10-01,SK,Slovakia,61.5,44.7,86.1,54.6
+2025-10-01,SK,Slovakia,61.5,44.7,86.1,54.5
 2026-01-01,SK,Slovakia,38.0,45.7,33.9,50.6
 2026-04-01,SK,Slovakia,37.3,41.7,28.0,43.5
 2026-07-01,SK,Slovakia,40.3,39.1,37.4,44.3
@@ -3298,7 +3298,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2007-01-01,SI,Slovenia,175.6,148.5,224.7,193.4
 2007-04-01,SI,Slovenia,277.6,145.7,516.3,219.2
 2007-07-01,SI,Slovenia,331.0,155.8,648.3,247.9
-2007-10-01,SI,Slovenia,205.2,146.2,312.1,247.4
+2007-10-01,SI,Slovenia,205.2,146.2,312.1,247.3
 2008-01-01,SI,Slovenia,219.7,140.9,362.4,258.4
 2008-04-01,SI,Slovenia,167.3,144.0,209.6,230.8
 2008-07-01,SI,Slovenia,181.4,127.1,279.8,193.4
@@ -3311,7 +3311,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2010-04-01,SI,Slovenia,114.5,94.3,151.1,135.0
 2010-07-01,SI,Slovenia,100.9,105.7,92.4,120.0
 2010-10-01,SI,Slovenia,94.2,95.6,91.6,114.1
-2011-01-01,SI,Slovenia,107.8,101.3,119.7,104.4
+2011-01-01,SI,Slovenia,107.8,101.3,119.7,104.3
 2011-04-01,SI,Slovenia,101.8,97.1,110.4,101.2
 2011-07-01,SI,Slovenia,71.4,86.3,44.4,93.8
 2011-10-01,SI,Slovenia,79.3,79.3,79.2,90.1
@@ -3322,7 +3322,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2013-01-01,SI,Slovenia,78.6,102.4,35.4,80.1
 2013-04-01,SI,Slovenia,84.0,91.4,70.5,81.9
 2013-07-01,SI,Slovenia,77.8,94.0,48.3,82.5
-2013-10-01,SI,Slovenia,66.2,89.8,23.3,76.6
+2013-10-01,SI,Slovenia,66.2,89.8,23.3,76.7
 2014-01-01,SI,Slovenia,62.7,85.0,22.2,72.7
 2014-04-01,SI,Slovenia,72.7,89.8,41.6,69.8
 2014-07-01,SI,Slovenia,58.2,82.5,14.0,65.0
@@ -3353,7 +3353,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2020-10-01,SI,Slovenia,104.4,96.8,118.3,86.7
 2021-01-01,SI,Slovenia,94.3,97.1,89.0,88.4
 2021-04-01,SI,Slovenia,94.6,98.8,86.8,95.2
-2021-07-01,SI,Slovenia,117.7,109.1,133.4,102.7
+2021-07-01,SI,Slovenia,117.7,109.1,133.4,102.8
 2021-10-01,SI,Slovenia,93.5,95.0,90.7,100.0
 2022-01-01,SI,Slovenia,140.9,109.7,197.5,111.7
 2022-04-01,SI,Slovenia,116.8,103.5,141.0,117.2
@@ -3406,7 +3406,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2007-04-01,ES,Spain,1005.0,768.2,1089.8,1095.5
 2007-07-01,ES,Spain,871.1,645.1,952.1,1032.2
 2007-10-01,ES,Spain,692.3,551.6,742.6,916.0
-2008-01-01,ES,Spain,541.0,466.0,567.9,777.3
+2008-01-01,ES,Spain,541.0,466.0,567.9,777.4
 2008-04-01,ES,Spain,423.9,369.8,443.3,632.1
 2008-07-01,ES,Spain,329.9,294.6,342.6,496.8
 2008-10-01,ES,Spain,279.4,252.2,289.1,393.5
@@ -3434,7 +3434,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2014-04-01,ES,Spain,49.5,74.4,40.5,49.2
 2014-07-01,ES,Spain,43.6,73.0,33.1,47.5
 2014-10-01,ES,Spain,45.7,73.1,35.9,47.3
-2015-01-01,ES,Spain,47.8,77.1,37.3,46.7
+2015-01-01,ES,Spain,47.8,77.1,37.3,46.6
 2015-04-01,ES,Spain,51.2,83.4,39.7,47.1
 2015-07-01,ES,Spain,51.3,84.2,39.5,49.0
 2015-10-01,ES,Spain,57.8,90.4,46.1,52.0
@@ -3456,7 +3456,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2019-10-01,ES,Spain,120.5,135.0,115.2,124.5
 2020-01-01,ES,Spain,102.3,120.6,95.7,118.8
 2020-04-01,ES,Spain,56.8,68.0,52.8,101.5
-2020-07-01,ES,Spain,59.8,68.4,56.7,84.9
+2020-07-01,ES,Spain,59.8,68.4,56.7,84.8
 2020-10-01,ES,Spain,65.3,68.3,64.3,71.0
 2021-01-01,ES,Spain,80.1,76.0,81.5,65.5
 2021-04-01,ES,Spain,92.8,90.6,93.6,74.5
@@ -3486,26 +3486,26 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2000-07-01,SE,Sweden,19.6,47.8,9.4,
 2000-10-01,SE,Sweden,22.8,50.0,13.0,22.0
 2001-01-01,SE,Sweden,30.2,48.3,23.7,24.2
-2001-04-01,SE,Sweden,22.0,43.1,14.4,23.7
+2001-04-01,SE,Sweden,22.0,43.1,14.4,23.6
 2001-07-01,SE,Sweden,19.8,42.3,11.7,23.7
 2001-10-01,SE,Sweden,21.7,42.8,14.1,23.4
 2002-01-01,SE,Sweden,20.4,42.3,12.5,21.0
 2002-04-01,SE,Sweden,22.6,44.7,14.6,21.1
-2002-07-01,SE,Sweden,22.7,48.9,13.2,21.8
+2002-07-01,SE,Sweden,22.7,48.9,13.2,21.9
 2002-10-01,SE,Sweden,22.6,49.3,12.9,22.1
 2003-01-01,SE,Sweden,29.3,53.5,20.6,24.3
 2003-04-01,SE,Sweden,30.0,59.2,19.5,26.1
 2003-07-01,SE,Sweden,27.8,55.7,17.7,27.4
 2003-10-01,SE,Sweden,30.9,59.0,20.8,29.5
 2004-01-01,SE,Sweden,33.8,64.5,22.6,30.6
-2004-04-01,SE,Sweden,32.9,61.2,22.6,31.4
+2004-04-01,SE,Sweden,32.9,61.2,22.6,31.3
 2004-07-01,SE,Sweden,35.7,63.4,25.7,33.3
 2004-10-01,SE,Sweden,39.2,63.9,30.3,35.4
 2005-01-01,SE,Sweden,37.7,60.1,29.6,36.4
 2005-04-01,SE,Sweden,37.9,73.5,25.0,37.6
-2005-07-01,SE,Sweden,45.4,75.1,34.7,40.1
+2005-07-01,SE,Sweden,45.4,75.1,34.7,40.0
 2005-10-01,SE,Sweden,47.4,77.8,36.5,42.1
-2006-01-01,SE,Sweden,41.1,80.0,27.0,42.9
+2006-01-01,SE,Sweden,41.1,80.0,27.0,43.0
 2006-04-01,SE,Sweden,56.4,79.2,48.1,47.6
 2006-07-01,SE,Sweden,56.3,79.1,48.1,50.3
 2006-10-01,SE,Sweden,81.4,96.3,76.0,58.8
@@ -3536,7 +3536,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2013-01-01,SE,Sweden,40.4,43.9,39.2,35.9
 2013-04-01,SE,Sweden,37.3,42.6,35.4,36.7
 2013-07-01,SE,Sweden,45.1,46.2,44.7,39.5
-2013-10-01,SE,Sweden,45.0,42.7,45.8,41.9
+2013-10-01,SE,Sweden,45.0,42.7,45.8,42.0
 2014-01-01,SE,Sweden,43.3,53.3,39.7,42.7
 2014-04-01,SE,Sweden,44.1,56.1,39.8,44.4
 2014-07-01,SE,Sweden,65.9,58.2,68.7,49.6
@@ -3582,7 +3582,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2024-07-01,SE,Sweden,35.1,40.6,33.1,35.0
 2024-10-01,SE,Sweden,37.2,40.7,35.9,36.9
 2025-01-01,SE,Sweden,44.8,41.3,46.1,38.4
-2025-04-01,SE,Sweden,41.5,40.6,41.9,39.7
+2025-04-01,SE,Sweden,41.5,40.6,41.9,39.6
 2025-07-01,SE,Sweden,36.6,42.5,34.5,40.0
 2025-10-01,SE,Sweden,37.6,40.7,36.5,40.1
 2026-01-01,SE,Sweden,41.4,41.9,41.2,39.3
@@ -3593,12 +3593,12 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 1992-10-01,TR,Turkey,61.4,83.2,59.6,64.9
 1993-01-01,TR,Turkey,64.8,76.5,63.8,65.1
 1993-04-01,TR,Turkey,72.5,91.1,71.0,66.3
-1993-07-01,TR,Turkey,73.1,91.8,71.6,67.9
+1993-07-01,TR,Turkey,73.1,91.8,71.6,68.0
 1993-10-01,TR,Turkey,85.2,104.1,83.6,73.9
 1994-01-01,TR,Turkey,104.9,123.0,103.4,83.9
 1994-04-01,TR,Turkey,60.7,81.6,59.0,81.0
 1994-07-01,TR,Turkey,63.4,78.3,62.2,78.5
-1994-10-01,TR,Turkey,69.2,95.8,66.9,74.6
+1994-10-01,TR,Turkey,69.2,95.8,66.9,74.5
 1995-01-01,TR,Turkey,73.8,91.0,72.4,66.8
 1995-04-01,TR,Turkey,68.4,80.3,67.5,68.7
 1995-07-01,TR,Turkey,67.5,79.6,66.5,69.7
@@ -3645,7 +3645,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2005-10-01,TR,Turkey,88.3,76.2,89.3,73.9
 2006-01-01,TR,Turkey,85.8,53.2,88.5,80.7
 2006-04-01,TR,Turkey,91.0,65.6,93.0,84.9
-2006-07-01,TR,Turkey,79.1,51.8,81.3,86.1
+2006-07-01,TR,Turkey,79.1,51.8,81.3,86.0
 2006-10-01,TR,Turkey,77.1,51.3,79.3,83.2
 2007-01-01,TR,Turkey,81.5,55.5,83.5,82.2
 2007-04-01,TR,Turkey,88.8,55.1,91.5,81.6
@@ -3682,7 +3682,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2015-01-01,TR,Turkey,119.5,41.8,126.1,127.4
 2015-04-01,TR,Turkey,126.9,44.9,133.9,123.0
 2015-07-01,TR,Turkey,128.3,43.2,135.5,119.7
-2015-10-01,TR,Turkey,122.3,36.6,129.6,124.3
+2015-10-01,TR,Turkey,122.3,36.6,129.6,124.2
 2016-01-01,TR,Turkey,170.2,43.3,181.0,136.9
 2016-04-01,TR,Turkey,126.1,43.7,133.2,136.7
 2016-07-01,TR,Turkey,129.8,39.2,137.5,137.1
@@ -3751,7 +3751,7 @@ quarter,country_code,country,homes_approved,houses_approved,flats_approved,homes
 2023-10-01,UA,Ukraine,46.0,89.2,35.7,45.3
 2024-01-01,UA,Ukraine,47.2,101.8,34.1,43.2
 2024-04-01,UA,Ukraine,47.1,96.6,35.2,44.6
-2024-07-01,UA,Ukraine,35.9,80.9,25.1,44.1
+2024-07-01,UA,Ukraine,35.9,80.9,25.1,44.0
 2024-10-01,UA,Ukraine,41.7,78.2,32.9,43.0
 2025-01-01,UA,Ukraine,62.6,97.3,54.3,46.8
 2025-04-01,UA,Ukraine,62.0,119.7,48.1,50.5
