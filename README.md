@@ -2,12 +2,12 @@ Finland approves 59% fewer new homes than in 2019, the fewest since at least 199
 
 ## What stands out
 
-- **Austria, Slovakia and Sweden have fallen by 40% or more since 2019 too**, and Germany and Norway by about a third.
+- **Austria, Slovakia, Luxembourg and Sweden have fallen by 40% or more since 2019 too**, as has Ukraine, which is at war. Germany, Denmark and Norway are down by about a third.
 - **Spain approves more than twice as many homes as in 2019**, but still only about a quarter of what it did at the height of its building boom in 2007.
 - **In Greece approvals have tripled since 2019**, from a very low level. They are a fifth of what they were in early 2006.
 - **In the EU as a whole approvals are up 12% in a year**, and still 39% below their peak in early 2007.
 
-These figures use averages of four quarters, up to September 2026, or June 2026 for the EU and ten countries, among them Austria, Sweden and Greece.
+These figures use averages of four quarters, up to September 2026, or June 2026 for the EU and nine countries, among them Austria, Sweden and Greece.
 
 ## Data
 
