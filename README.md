@@ -1,10 +1,11 @@
-Finland approves 59% fewer new homes than in 2019, the fewest since at least 1995. This dataset shows how many new homes got a building permit in 36 European countries, quarter by quarter, for most since 2000.
+Finland approves 59% fewer new homes than in 2019, about as few as at any time since its records began in 1995. This dataset shows how many new homes got a building permit in 36 European countries, quarter by quarter, for most since 2000.
 
 ## What stands out
 
-- **Austria, Slovakia, Luxembourg and Sweden have fallen by 40% or more since 2019 too**, as has Ukraine, which is at war. Germany, Denmark and Norway are down by about a third.
+- **Austria, Slovakia and Sweden have fallen by 40% or more since 2019 too**, as has Ukraine, which is at war. Germany, Denmark and Norway are down by about a third.
 - **Spain approves more than twice as many homes as in 2019**, but still only about a quarter of what it did at the height of its building boom in 2007.
-- **In Greece approvals have tripled since 2019**, from a very low level. They are a fifth of what they were in early 2006.
+- **In Greece approvals have tripled since 2019**, from a very low level. That is still far below the building boom of 2005 and 2006.
+- **Turkey has the biggest rise since 2019**: approvals have almost quadrupled. In Montenegro and Cyprus they have more than doubled.
 - **In the EU as a whole approvals are up 12% in a year**, and still 39% below their peak in early 2007.
 
 These figures use averages of four quarters, up to September 2026, or June 2026 for the EU and nine countries, among them Austria, Sweden and Greece.
@@ -17,9 +18,9 @@ These figures use averages of four quarters, up to September 2026, or June 2026 
 
 - **An index compares a country with itself.** It doesn't say who builds most.
 - **A permit is not a home.** Some projects start late or never.
-- **Small countries jump around.** One big project can double a quarter in Montenegro, Malta or Cyprus.
+- **Small countries jump around.** One big project can double a quarter in Montenegro, Malta or Cyprus. Montenegro's figures are comparable only from 2010.
 - **Rules differ.** What needs a permit, and when it is counted, varies by country and can change.
-- **The newest quarters are provisional.**
+- **The newest quarters are provisional, and revisions can be large.** Austria's whole series is an estimate, and its first figures for two quarters of 2025 were later cut by 14% and 26%.
 - **Series differ in length.** The EU starts in 2005, Albania in 2015, Ukraine in 2018 and Moldova in 2021. Bosnia and Herzegovina stops in 2023.
 - **Student halls, care homes and other shared housing are left out.** So are Switzerland and the United Kingdom, which have no current figures in this table.
 

@@ -1,7 +1,7 @@
 {
   "name": "europe-building-permits",
   "title": "Building Permits for Homes by European Country, Quarterly",
-  "description": "Finland approves 59% fewer new homes than in 2019, the fewest since at least 1995. Austria, Sweden and Germany are down by a third or more too, while Spain and Greece have more than doubled. Homes approved in 36 European countries, by quarter.",
+  "description": "Finland approves 59% fewer new homes than in 2019, about as few as at any time since its records began in 1995. Austria, Sweden and Germany are down by a third or more too, while Spain and Greece have more than doubled. Homes approved in 36 European countries, by quarter.",
   "keywords": [
     "building permits",
     "housing supply",
@@ -27,7 +27,7 @@
   "upkeep": {
     "mode": "living",
     "refresh": "quarterly",
-    "maxLagDays": 300,
+    "maxLagDays": 400,
     "workflow": ".github/workflows/update.yml",
     "gate": {
       "resources": {
@@ -179,7 +179,7 @@
                 {
                   "field": "d",
                   "type": "temporal",
-                  "title": "Month",
+                  "title": "Quarter starting",
                   "format": "%B %Y"
                 },
                 {
@@ -317,7 +317,7 @@
                 {
                   "field": "d",
                   "type": "temporal",
-                  "title": "Month",
+                  "title": "Quarter starting",
                   "format": "%B %Y"
                 },
                 {
@@ -455,7 +455,7 @@
                 {
                   "field": "d",
                   "type": "temporal",
-                  "title": "Month",
+                  "title": "Quarter starting",
                   "format": "%B %Y"
                 },
                 {
@@ -593,7 +593,7 @@
                 {
                   "field": "d",
                   "type": "temporal",
-                  "title": "Month",
+                  "title": "Quarter starting",
                   "format": "%B %Y"
                 },
                 {

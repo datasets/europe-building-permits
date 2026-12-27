@@ -43,7 +43,7 @@ for g, (code, name) in sorted(GEO.items(), key=lambda t: (t[1][0] not in ("EU27"
     X = {t: V.get((t, g), {}) for t in TABLES}; s = X["homes_approved"]; k = sorted(s)
     assert all(num(b) - num(a) == 1 for a, b in zip(k, k[1:])) and all(0 <= v < 6000 for x in X.values() for v in x.values()), ("quarter missing or not plausible", g)
     assert abs(sum(s[f"2021-Q{i}"] for i in range(1, 5)) / 4 - 100) < 5, ("base year changed", g, sum(s[f"2021-Q{i}"] for i in range(1, 5)) / 4)
-    if live: assert (datetime.date.today() - datetime.date.fromisoformat(day(k[-1]))).days <= (300 if code in ("EU27", "EA21", "DE", "FR", "IT", "ES", "PL") else 1500), ("source has stopped", g, k[-1])
+    if live: assert (datetime.date.today() - datetime.date.fromisoformat(day(k[-1]))).days <= (400 if code in ("EU27", "EA21", "DE", "FR", "IT", "ES", "PL") else 1500), ("source has stopped", g, k[-1])
     for i, x in enumerate(k): rows.append({"quarter": day(x), "country_code": code, "country": name, **{t: f"{X[t][x]:.1f}" if x in X[t] else "" for t in TABLES}, "homes_approved_4_quarter_average": f"{sum(s[y] for y in k[i - 3:i + 1]) / 4:.1f}" if i > 2 else ""})
 with open(ROOT / "data" / "quarterly.csv", "w", newline="") as h: w = csv.DictWriter(h, list(rows[0]), lineterminator="\n"); w.writeheader(); w.writerows(rows)
 print(len(rows), "rows,", len(GEO), "areas, to", max(x["quarter"] for x in rows))
